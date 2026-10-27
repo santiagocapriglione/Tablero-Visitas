@@ -287,9 +287,9 @@
    },
    "contacto": {
     "nombre": "Gabriela",
-    "telefono": ""
+    "telefono": "+5491161495652"
    },
-   "comentario": "Interesada en Pinto 3575. Santiago pidió llamado con recordatorio y mensaje listo para el lunes 2/11. Falta teléfono (y fecha/detalle de la visita).",
+   "comentario": "Interesada en Pinto 3575. Santiago pidió llamado con recordatorio y mensaje listo para el lunes 2/11. Falta fecha/detalle de la visita.",
    "resultado": "positiva",
    "calificacion": 3,
    "recontactar": "2026-11-02",
@@ -301,7 +301,7 @@
      "nota": "Recordatorio armado para el lunes 2/11 10:00 con mensaje de WhatsApp listo."
     }
    ],
-   "updatedAt": "2026-10-27T14:39:00.000Z"
+   "updatedAt": "2026-10-27T14:45:00.000Z"
   }
  ],
  "contactos": [
@@ -1091,5 +1091,5 @@
    "updatedAt": "2026-10-21T18:09:49.000Z"
   }
  ],
- "updatedAt": "2026-10-27T14:39:00.000Z"
+ "updatedAt": "2026-10-27T14:45:00.000Z"
 }
