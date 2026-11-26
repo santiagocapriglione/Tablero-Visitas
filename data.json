@@ -876,9 +876,11 @@
    "temas": [
     "hoteles",
     "proyectos",
-    "tierras"
+    "tierras",
+    "Mendoza",
+    "Tigre"
    ],
-   "notas": "Hotelera: tiene varios hoteles (Méndez, Tigre, etc.). Inversora del listado para ofrecerle proyectos (desarrollos / pozo); confirmar si además compra tierras. Pendiente: cómo la conoce y qué busca hoy (hoteles para comprar/operar u otra inversión).",
+   "notas": "Hotelera: tiene varios hoteles (Mendoza, Tigre, etc.). Inversora del listado para ofrecerle proyectos (desarrollos / pozo); confirmar si además compra tierras. Pendiente: cómo la conoce y qué busca hoy (hoteles para comprar/operar u otra inversión).",
    "ultimoContacto": "",
    "frecuenciaDias": 60,
    "proximoContacto": "2026-09-11",
@@ -896,10 +898,10 @@
     {
      "fecha": "2026-11-26",
      "canal": "nota",
-     "nota": "Corregido el nombre (antes 'Alejandro Rivero') → Alejandra Riveiro. Hotelera con varios hoteles (Méndez, Tigre, etc.). Cargado teléfono."
+     "nota": "Corregido el nombre (antes 'Alejandro Rivero') → Alejandra Riveiro. Hotelera con varios hoteles (Mendoza, Tigre, etc.). Cargado teléfono."
     }
    ],
-   "updatedAt": "2026-11-26T12:00:00.000Z"
+   "updatedAt": "2026-11-26T12:30:00.000Z"
   },
   {
    "id": "cagustinquiroga110926",
@@ -1096,5 +1098,5 @@
    "updatedAt": "2026-10-21T18:09:49.000Z"
   }
  ],
- "updatedAt": "2026-11-26T12:00:00.000Z"
+ "updatedAt": "2026-11-26T12:30:00.000Z"
 }
