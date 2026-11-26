@@ -1,1095 +1,1100 @@
 {
- "visitas": [
-  {
-   "id": "vtamara250725",
-   "fechaVisita": "2026-07-25",
-   "propiedad": {
-    "direccion": "Libertad 2860 y Agustín Álvarez 2562",
-    "localidad": "Florida",
-    "linkHoughton": "",
-    "linkTokko": "",
-    "dropbox": "10 Propiedades Generales / Florida / Libertad 2860"
-   },
-   "contacto": {
-    "nombre": "Tamara",
-    "telefono": "+5491157071958"
-   },
-   "comentario": "Visita con Tamara y su familia (marido y dos hijos, ~6 y 14). Vieron dos casas en Florida: Libertad 2860 y Agustín Álvarez 2562. Ya habíamos ido a ver Chacabuco / Monasterio hace un tiempo. Viven en Pilar en una casa (lote 20x40) y buscan mudarse a esta zona. Van a ver varias casas más. Plan: escribirles el lunes 27/7 para ver si alguna de estas casas les sirve o si podemos tomar la búsqueda. Email: tamara.zuccala@outlook.com. Tel: +5491157071958.",
-   "resultado": "neutra",
-   "calificacion": 0,
-   "recontactar": "2026-07-27",
-   "recontactado": false,
-   "calendarEventId": "o920b4jajo6848m7d2573m2nts",
-   "seguimiento": [
+  "visitas": [
     {
-     "fecha": "2026-07-25",
-     "nota": "Visita a Libertad 2860 y Agustín Álvarez 2562 (Florida) con Tamara y familia. Buscan mudarse desde Pilar. Van a ver más casas. Recontactar el lunes para ver interés / tomar la búsqueda."
-    }
-   ],
-   "updatedAt": "2026-07-25T15:20:00.000Z"
-  },
-  {
-   "id": "vayelen250710",
-   "fechaVisita": "2026-07-10",
-   "propiedad": {
-    "direccion": "Pinto 3575, 2°B",
-    "localidad": "Saavedra, CABA",
-    "linkHoughton": "",
-    "linkTokko": "",
-    "dropbox": "10 Propiedades Generales / Saavedra / Pinto 3575"
-   },
-   "contacto": {
-    "nombre": "Ayelén",
-    "telefono": "+5491141635428"
-   },
-   "comentario": "Vino con su novio. Les gustó mucho, pidieron los planos e iban a evaluar si pueden avanzar. Se les explicó cómo se realiza la venta/cesión. Ya habían reservado un departamento que por un embargo no pudieron comprar, así que están bastante interesados.",
-   "resultado": "positiva",
-   "calificacion": 4,
-   "recontactar": "2026-07-13",
-   "recontactado": false,
-   "calendarEventId": "dilmqg0h03296be8h2bp6kva8g",
-   "seguimiento": [
-    {
-     "fecha": "2026-07-10",
-     "nota": "Visita realizada con Ayelén y su novio. Muy interesados (venían de una reserva caída por embargo). Pidieron planos, evalúan avanzar."
-    }
-   ],
-   "updatedAt": "2026-07-10T20:45:00.000Z"
-  },
-  {
-   "id": "vmatias310726",
-   "fechaVisita": "2026-07-31",
-   "propiedad": {
-    "direccion": "Pinto 3575",
-    "localidad": "Saavedra, CABA",
-    "linkHoughton": "",
-    "linkTokko": "",
-    "dropbox": "10 Propiedades Generales / Saavedra / Pinto 3575"
-   },
-   "contacto": {
-    "nombre": "Matías",
-    "telefono": ""
-   },
-   "comentario": "Visita con Matías, vio el 1° y el 2° piso. Le gustó mucho, pidió los planos. Perfil algo inseguro y dijo que iba a consultar con la madre antes de decidir. Contactarlo sin falta el lunes.",
-   "resultado": "positiva",
-   "calificacion": 4,
-   "recontactar": "2026-08-03",
-   "recontactado": false,
-   "calendarEventId": "40ppcpsepdfjsf2472fb6qsuvs",
-   "seguimiento": [
-    {
-     "fecha": "2026-07-31",
-     "nota": "Visita realizada con Matías. Vio 1° y 2° piso de Pinto 3575, le gustó mucho, pidió planos. Perfil inseguro, consulta con la madre. Recontactar sin falta el lunes 3/8."
-    }
-   ],
-   "updatedAt": "2026-07-31T14:54:00.000Z"
-  },
-  {
-   "id": "vnatacha150826",
-   "fechaVisita": "2026-08-15",
-   "propiedad": {
-    "direccion": "Pinto 3575, 2°",
-    "localidad": "Saavedra, CABA",
-    "linkHoughton": "",
-    "linkTokko": "",
-    "dropbox": "10 Propiedades Generales / Saavedra / Pinto 3575"
-   },
-   "contacto": {
-    "nombre": "Natacha",
-    "telefono": "+5491159967225"
-   },
-   "comentario": "Visita al 2° piso con Natacha, su pareja y unos amigos. Parece que les gustó. Plan: escribirles el lunes 17/8 (feriado) o martes 18/8 para empujar una segunda visita y avanzar hacia la reserva.",
-   "resultado": "positiva",
-   "calificacion": 4,
-   "recontactar": "2026-08-18",
-   "recontactado": false,
-   "calendarEventId": "1qopmb5v6ihbml3isbhfhd0ebk",
-   "seguimiento": [
-    {
-     "fecha": "2026-08-15",
-     "nota": "Visita realizada con Natacha, su pareja y amigos al 2° de Pinto 3575. Les gustó. Recontactar para segunda visita + reserva (lunes 17/8 es feriado, recordatorio armado para el martes 18/8 a las 10)."
-    }
-   ],
-   "updatedAt": "2026-08-15T17:30:00.000Z"
-  },
-  {
-   "id": "vmacarena021026",
-   "fechaVisita": "2026-10-02",
-   "propiedad": {
-    "direccion": "A confirmar",
-    "localidad": "",
-    "linkHoughton": "",
-    "linkTokko": "",
-    "dropbox": ""
-   },
-   "contacto": {
-    "nombre": "Macarena (esposa de Gonzalo)",
-    "telefono": "+5491165159821"
-   },
-   "comentario": "Vino Macarena, esposa de Gonzalo. Preguntó por expensas, si hay cochera de cortesía, si hay grupo electrógeno y otras cuestiones. Pendiente: pasarle esas respuestas. Propiedad a confirmar.",
-   "resultado": "positiva",
-   "calificacion": 3,
-   "recontactar": "2026-10-04",
-   "recontactado": false,
-   "calendarEventId": "p97b9c0e0np6omu1knfhh2h7io",
-   "seguimiento": [],
-   "updatedAt": "2026-10-02T16:59:39.000Z"
-  },
-  {
-   "id": "vlucas101026",
-   "fechaVisita": "2026-10-10",
-   "propiedad": {
-    "direccion": "Pinto 3575",
-    "localidad": "Saavedra, CABA",
-    "linkHoughton": "",
-    "linkTokko": "",
-    "dropbox": "10 Propiedades Generales / Saavedra / Pinto 3575"
-   },
-   "contacto": {
-    "nombre": "Lucas Gaeta",
-    "telefono": "+5491171771792"
-   },
-   "comentario": "Visita con Lucas a Pinto 3575. Está muy interesado; tiene que cerrarlo con la madre. En teoría el lunes va a tener definido. Escribirle el lunes 12/10.",
-   "resultado": "positiva",
-   "calificacion": 4,
-   "recontactar": "2026-10-12",
-   "recontactado": false,
-   "calendarEventId": "9650jnbjarlfmi0crj1bknbta0",
-   "seguimiento": [
-    {
-     "fecha": "2026-10-10",
-     "nota": "Visita realizada con Lucas a Pinto 3575. Muy interesado, define con la madre; el lunes 12/10 tendría la decisión. Recontactar el lunes."
-    }
-   ],
-   "updatedAt": "2026-10-10T16:40:00.000Z"
-  },
-  {
-   "id": "vmaria101026",
-   "fechaVisita": "2026-10-10",
-   "propiedad": {
-    "direccion": "Perú 934",
-    "localidad": "Acassuso",
-    "linkHoughton": "",
-    "linkTokko": "",
-    "dropbox": "10 Propiedades Generales / Acassuso / Perú 934"
-   },
-   "contacto": {
-    "nombre": "María Saa",
-    "telefono": "+5491130120977"
-   },
-   "comentario": "Interesado/a en Casa Perú. Hacer seguimiento y estarle encima: recontactar el martes 13/10. Fecha de visita a confirmar.",
-   "resultado": "positiva",
-   "calificacion": 3,
-   "recontactar": "2026-10-13",
-   "recontactado": false,
-   "calendarEventId": "q0p5vnonpdcemve6pia56r7ajg",
-   "seguimiento": [
-    {
-     "fecha": "2026-10-10",
-     "nota": "Santiago pide seguirlo de cerca por Casa Perú; recordatorio el martes 13/10 a las 10."
-    }
-   ],
-   "updatedAt": "2026-10-10T17:20:00.000Z"
-  },
-  {
-   "id": "vcamila101026",
-   "fechaVisita": "2026-10-10",
-   "propiedad": {
-    "direccion": "Perú 934",
-    "localidad": "Acassuso",
-    "linkHoughton": "",
-    "linkTokko": "",
-    "dropbox": "10 Propiedades Generales / Acassuso / Perú 934"
-   },
-   "contacto": {
-    "nombre": "Camila",
-    "telefono": "+5492236214092"
-   },
-   "comentario": "Interesado/a en Casa Perú. Hacer seguimiento y estarle encima: recontactar el martes 13/10. Fecha de visita a confirmar.",
-   "resultado": "positiva",
-   "calificacion": 3,
-   "recontactar": "2026-10-13",
-   "recontactado": false,
-   "calendarEventId": "q0p5vnonpdcemve6pia56r7ajg",
-   "seguimiento": [
-    {
-     "fecha": "2026-10-10",
-     "nota": "Santiago pide seguirlo de cerca por Casa Perú; recordatorio el martes 13/10 a las 10."
-    }
-   ],
-   "updatedAt": "2026-10-10T17:20:00.000Z"
-  },
-  {
-   "id": "vsantiago101026",
-   "fechaVisita": "2026-10-10",
-   "propiedad": {
-    "direccion": "Perú 934",
-    "localidad": "Acassuso",
-    "linkHoughton": "",
-    "linkTokko": "",
-    "dropbox": "10 Propiedades Generales / Acassuso / Perú 934"
-   },
-   "contacto": {
-    "nombre": "Santiago Tatool (productor)",
-    "telefono": "+5491168803401"
-   },
-   "comentario": "Interesado/a en Casa Perú. Hacer seguimiento y estarle encima: recontactar el martes 13/10. Es productor (trae/acompaña interesados). Fecha de visita a confirmar.",
-   "resultado": "positiva",
-   "calificacion": 3,
-   "recontactar": "2026-10-13",
-   "recontactado": false,
-   "calendarEventId": "q0p5vnonpdcemve6pia56r7ajg",
-   "seguimiento": [
-    {
-     "fecha": "2026-10-10",
-     "nota": "Santiago pide seguirlo de cerca por Casa Perú; recordatorio el martes 13/10 a las 10."
-    }
-   ],
-   "updatedAt": "2026-10-10T17:20:00.000Z"
-  },
-  {
-   "id": "vpatricia141026",
-   "fechaVisita": "2026-10-14",
-   "propiedad": {
-    "direccion": "Vergara 2251",
-    "localidad": "Florida",
-    "linkHoughton": "",
-    "linkTokko": "",
-    "dropbox": "10 Propiedades Generales / Florida / Vergara 2251"
-   },
-   "contacto": {
-    "nombre": "Patricia",
-    "telefono": "+5491130819974"
-   },
-   "comentario": "Visitó Vergara 2251. Ya vendió su casa de Martínez (tiene la plata disponible). Contactarla e incentivarla a hacer una oferta de compra interesante.",
-   "resultado": "positiva",
-   "calificacion": 3,
-   "recontactar": "2026-10-16",
-   "recontactado": false,
-   "calendarEventId": "a56m0k08k1a2qsmgmu0pi6fsro",
-   "seguimiento": [
-    {
-     "fecha": "2026-10-14",
-     "nota": "Visita a Vergara 2251. Patricia vendió su casa de Martínez; empujarla a hacer una oferta de compra interesante. Recordatorio en Calendar el 16/10 a las 10."
-    }
-   ],
-   "updatedAt": "2026-10-14T16:30:00.000Z"
-  },
-  {
-   "id": "vgabriela271026",
-   "fechaVisita": "2026-10-27",
-   "propiedad": {
-    "direccion": "Pinto 3575",
-    "localidad": "Saavedra, CABA",
-    "linkHoughton": "",
-    "linkTokko": "",
-    "dropbox": "10 Propiedades Generales / Saavedra / Pinto 3575"
-   },
-   "contacto": {
-    "nombre": "Gabriela",
-    "telefono": "+5491161495652"
-   },
-   "comentario": "Interesada en Pinto 3575. Santiago pidió llamado con recordatorio y mensaje listo para el lunes 2/11. Falta fecha/detalle de la visita.",
-   "resultado": "positiva",
-   "calificacion": 3,
-   "recontactar": "2026-11-02",
-   "recontactado": false,
-   "calendarEventId": "l8dv3bhob03376cghenisi7kv0",
-   "seguimiento": [
-    {
-     "fecha": "2026-10-27",
-     "nota": "Recordatorio armado para el lunes 2/11 10:00 con mensaje de WhatsApp listo."
-    }
-   ],
-   "updatedAt": "2026-10-27T14:45:00.000Z"
-  }
- ],
- "contactos": [
-  {
-   "id": "cpaula190826",
-   "nombre": "Paula Micele",
-   "telefono": "+5491160232401",
-   "email": "",
-   "relacion": "Mamá de Vito (compañero de Cata) · esposa de Martín Micele · arquitecta",
-   "tipos": [
-    "flipping",
-    "construccion"
-   ],
-   "prioridad": "alta",
-   "temas": [
-    "flipping",
-    "reciclado de unidades",
-    "obra"
-   ],
-   "notas": "Arquitecta, está haciendo flipping por su cuenta. Cruce casual el 19/8. Buen perfil para llevarle unidades a reciclar y para sumarla como socia/ejecutora de obra en flips propios.",
-   "ultimoContacto": "2026-08-19",
-   "frecuenciaDias": 45,
-   "proximoContacto": "2026-10-03",
-   "interacciones": [
-    {
-     "fecha": "2026-08-19",
-     "canal": "encuentro",
-     "nota": "Me la crucé. Está haciendo flipping. Pendiente: pedirle el teléfono y proponerle un café para ver qué está buscando y mostrarle unidades para reciclar."
+      "id": "vtamara250725",
+      "fechaVisita": "2026-07-25",
+      "propiedad": {
+        "direccion": "Libertad 2860 y Agustín Álvarez 2562",
+        "localidad": "Florida",
+        "linkHoughton": "",
+        "linkTokko": "",
+        "dropbox": "10 Propiedades Generales / Florida / Libertad 2860"
+      },
+      "contacto": {
+        "nombre": "Tamara",
+        "telefono": "+5491157071958"
+      },
+      "comentario": "Visita con Tamara y su familia (marido y dos hijos, ~6 y 14). Vieron dos casas en Florida: Libertad 2860 y Agustín Álvarez 2562. Ya habíamos ido a ver Chacabuco / Monasterio hace un tiempo. Viven en Pilar en una casa (lote 20x40) y buscan mudarse a esta zona. Van a ver varias casas más. Plan: escribirles el lunes 27/7 para ver si alguna de estas casas les sirve o si podemos tomar la búsqueda. Email: tamara.zuccala@outlook.com. Tel: +5491157071958.",
+      "resultado": "neutra",
+      "calificacion": 0,
+      "recontactar": "2026-07-27",
+      "recontactado": false,
+      "calendarEventId": "o920b4jajo6848m7d2573m2nts",
+      "seguimiento": [
+        {
+          "fecha": "2026-07-25",
+          "nota": "Visita a Libertad 2860 y Agustín Álvarez 2562 (Florida) con Tamara y familia. Buscan mudarse desde Pilar. Van a ver más casas. Recontactar el lunes para ver interés / tomar la búsqueda."
+        }
+      ],
+      "updatedAt": "2026-07-25T15:20:00.000Z"
     },
     {
-     "fecha": "2026-08-19",
-     "canal": "nota",
-     "nota": "Datos corregidos: Vito es compañero de Cata; el marido es Martín Micele. Pendiente: copiar el teléfono desde WhatsApp para activar el botón."
-    }
-   ],
-   "updatedAt": "2026-08-19T14:20:00.000Z"
-  },
-  {
-   "id": "cnachosarcchi190826",
-   "nombre": "Nacho Sarcchi",
-   "telefono": "",
-   "email": "",
-   "relacion": "Contacto de negocios · exportador",
-   "tipos": [
-    "negocios",
-    "captaciones"
-   ],
-   "prioridad": "alta",
-   "temas": [
-    "exportación",
-    "Cachafaz",
-    "captaciones para vender"
-   ],
-   "notas": "Me dio bastantes propiedades/cosas para vender. Es exportador (rubro alimentos — confirmar producto exacto). Idea concreta: proponerle exportar Cachafaz. Doble vía: captaciones para vender + negocio de exportación.",
-   "ultimoContacto": "2026-08-19",
-   "frecuenciaDias": 30,
-   "proximoContacto": "2026-09-18",
-   "interacciones": [
-    {
-     "fecha": "2026-08-19",
-     "canal": "encuentro",
-     "nota": "Cruce. Me pasó varias cosas para vender. Pendiente: ordenar el listado de lo que me dio y plantearle la exportación de Cachafaz."
-    }
-   ],
-   "updatedAt": "2026-08-19T12:00:00.000Z"
-  },
-  {
-   "id": "cdaniarq190826",
-   "nombre": "Dani (arquitecto)",
-   "telefono": "",
-   "email": "",
-   "relacion": "Hermano de una amiga de Juli · arquitecto",
-   "tipos": [
-    "terrenos",
-    "desarrollos",
-    "construccion"
-   ],
-   "prioridad": "alta",
-   "temas": [
-    "terrenos",
-    "desarrollos"
-   ],
-   "notas": "Busca terrenos para desarrollar. Confirmar zonas y m² objetivo, y si compra él o para un tercero/inversores.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 45,
-   "proximoContacto": "2026-08-19",
-   "interacciones": [
-    {
-     "fecha": "2026-08-19",
-     "canal": "nota",
-     "nota": "Alta en la base. Busca terrenos. Pendiente: conseguir teléfono vía Juli y mandarle los terrenos en cartera."
-    }
-   ],
-   "updatedAt": "2026-08-19T12:00:00.000Z"
-  },
-  {
-   "id": "cmatigoni190826",
-   "nombre": "Mati Goñi",
-   "telefono": "",
-   "email": "",
-   "relacion": "Contacto personal",
-   "tipos": [
-    "terrenos",
-    "desarrollos"
-   ],
-   "prioridad": "alta",
-   "temas": [
-    "terrenos"
-   ],
-   "notas": "Busca terrenos. Definir zona, presupuesto y si va por incidencia o por m² vendible.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 45,
-   "proximoContacto": "2026-08-19",
-   "interacciones": [
-    {
-     "fecha": "2026-08-19",
-     "canal": "nota",
-     "nota": "Alta en la base. Busca terrenos. Pendiente: mandarle la cartera de terrenos."
-    }
-   ],
-   "updatedAt": "2026-08-19T12:00:00.000Z"
-  },
-  {
-   "id": "cgabrielsaidman190826",
-   "nombre": "Gabriel Saidman",
-   "telefono": "",
-   "email": "",
-   "relacion": "Inversor",
-   "tipos": [
-    "oportunidades",
-    "flipping",
-    "compraventa"
-   ],
-   "prioridad": "alta",
-   "temas": [
-    "oportunidades",
-    "compras por debajo de mercado"
-   ],
-   "notas": "Siempre está buscando oportunidades. Es el contacto para mandarle todo lo que aparezca por debajo de valor de mercado, sin filtro de tipología.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 30,
-   "proximoContacto": "2026-09-11",
-   "interacciones": [
-    {
-     "fecha": "2026-08-19",
-     "canal": "nota",
-     "nota": "Alta en la base. Mandarle oportunidades apenas aparezcan."
+      "id": "vayelen250710",
+      "fechaVisita": "2026-07-10",
+      "propiedad": {
+        "direccion": "Pinto 3575, 2°B",
+        "localidad": "Saavedra, CABA",
+        "linkHoughton": "",
+        "linkTokko": "",
+        "dropbox": "10 Propiedades Generales / Saavedra / Pinto 3575"
+      },
+      "contacto": {
+        "nombre": "Ayelén",
+        "telefono": "+5491141635428"
+      },
+      "comentario": "Vino con su novio. Les gustó mucho, pidieron los planos e iban a evaluar si pueden avanzar. Se les explicó cómo se realiza la venta/cesión. Ya habían reservado un departamento que por un embargo no pudieron comprar, así que están bastante interesados.",
+      "resultado": "positiva",
+      "calificacion": 4,
+      "recontactar": "2026-07-13",
+      "recontactado": false,
+      "calendarEventId": "dilmqg0h03296be8h2bp6kva8g",
+      "seguimiento": [
+        {
+          "fecha": "2026-07-10",
+          "nota": "Visita realizada con Ayelén y su novio. Muy interesados (venían de una reserva caída por embargo). Pidieron planos, evalúan avanzar."
+        }
+      ],
+      "updatedAt": "2026-07-10T20:45:00.000Z"
     },
     {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Reconfirmado en el listado de inversores del 11/9. Sigue pendiente desde el 19/8: teléfono y mandarle oportunidades."
-    }
-   ],
-   "updatedAt": "2026-09-11T14:30:00.000Z"
-  },
-  {
-   "id": "cgonzachavez190826",
-   "nombre": "Gonza Chávez",
-   "telefono": "",
-   "email": "",
-   "relacion": "Contacto personal",
-   "tipos": [
-    "renta",
-    "compraventa"
-   ],
-   "prioridad": "media",
-   "temas": [
-    "renta",
-    "departamentos"
-   ],
-   "notas": "Estuvo por comprar un departamento para renta y no cerró. Retomar: ver si sigue con la idea, qué presupuesto maneja y mostrarle unidades con buena relación renta/precio.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 60,
-   "proximoContacto": "2026-08-19",
-   "interacciones": [
-    {
-     "fecha": "2026-08-19",
-     "canal": "nota",
-     "nota": "Alta en la base. Estuvo por comprar depto para renta. Pendiente: retomar la charla."
-    }
-   ],
-   "updatedAt": "2026-08-19T12:00:00.000Z"
-  },
-  {
-   "id": "cdanielkrakobsky190826",
-   "nombre": "Daniel Krakobsky",
-   "telefono": "",
-   "email": "",
-   "relacion": "Inversor",
-   "tipos": [
-    "flipping"
-   ],
-   "prioridad": "alta",
-   "temas": [
-    "flipping",
-    "unidades para reciclar"
-   ],
-   "notas": "Hace flipping. Mandarle unidades para reciclar y revender; consultarle también por obras que esté haciendo hoy.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 45,
-   "proximoContacto": "2026-08-19",
-   "interacciones": [
-    {
-     "fecha": "2026-08-19",
-     "canal": "nota",
-     "nota": "Alta en la base. Hace flipping. Pendiente: mandarle unidades para reciclar."
-    }
-   ],
-   "updatedAt": "2026-08-19T12:00:00.000Z"
-  },
-  {
-   "id": "ccharlysuliansky190826",
-   "nombre": "Charly Suliansky",
-   "telefono": "",
-   "email": "",
-   "relacion": "Contacto personal",
-   "tipos": [
-    "oportunidades"
-   ],
-   "prioridad": "media",
-   "temas": [],
-   "notas": "Alta preliminar — completar rubro de interés, tipo de inversión y datos de contacto en el próximo repaso.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 60,
-   "proximoContacto": "2026-08-19",
-   "interacciones": [
-    {
-     "fecha": "2026-08-19",
-     "canal": "nota",
-     "nota": "Alta en la base para no perderlo. Falta completar perfil e interés."
-    }
-   ],
-   "updatedAt": "2026-08-19T12:00:00.000Z"
-  },
-  {
-   "id": "calangoldfarb190826",
-   "nombre": "Alan Goldfarb",
-   "telefono": "",
-   "email": "",
-   "relacion": "Contacto personal",
-   "tipos": [
-    "oportunidades"
-   ],
-   "prioridad": "media",
-   "temas": [],
-   "notas": "Alta preliminar — completar rubro de interés, tipo de inversión y datos de contacto en el próximo repaso.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 60,
-   "proximoContacto": "2026-08-19",
-   "interacciones": [
-    {
-     "fecha": "2026-08-19",
-     "canal": "nota",
-     "nota": "Alta en la base para no perderlo. Falta completar perfil e interés."
-    }
-   ],
-   "updatedAt": "2026-08-19T12:00:00.000Z"
-  },
-  {
-   "id": "cciechocki190826",
-   "nombre": "Ciechocki",
-   "telefono": "",
-   "email": "",
-   "relacion": "Contacto personal",
-   "tipos": [
-    "oportunidades"
-   ],
-   "prioridad": "media",
-   "temas": [],
-   "notas": "Alta preliminar — falta nombre completo, rubro de interés y datos de contacto.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 60,
-   "proximoContacto": "2026-08-19",
-   "interacciones": [
-    {
-     "fecha": "2026-08-19",
-     "canal": "nota",
-     "nota": "Alta en la base para no perderlo. Falta completar nombre e interés."
-    }
-   ],
-   "updatedAt": "2026-08-19T12:00:00.000Z"
-  },
-  {
-   "id": "cnicolasvalota190826",
-   "nombre": "Nicolás Valota",
-   "telefono": "",
-   "email": "",
-   "relacion": "Colega del rubro",
-   "tipos": [
-    "oportunidades",
-    "compraventa",
-    "negocios"
-   ],
-   "prioridad": "media",
-   "temas": [
-    "inversión",
-    "operaciones en conjunto"
-   ],
-   "notas": "Colega. Contacto para inversión: pasarle oportunidades y ver de armar operaciones en conjunto. Pendiente: definir qué tipo de inversión busca (ticket, zona, tipología) y cargar el teléfono.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 60,
-   "proximoContacto": "2026-08-19",
-   "interacciones": [
-    {
-     "fecha": "2026-08-19",
-     "canal": "nota",
-     "nota": "Alta en la base. Colega, contacto para inversión. Pendiente: teléfono y definir qué busca."
-    }
-   ],
-   "updatedAt": "2026-08-19T14:35:00.000Z"
-  },
-  {
-   "id": "cnataliaastiz110926",
-   "nombre": "Natalia Astiz",
-   "telefono": "",
-   "email": "",
-   "relacion": "Inversor",
-   "tipos": [
-    "desarrollos",
-    "pozo",
-    "terrenos",
-    "oportunidades"
-   ],
-   "prioridad": "alta",
-   "temas": [
-    "proyectos",
-    "tierras"
-   ],
-   "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso. Pendiente: teléfono, tipo de inversión que busca (ticket, zona, tipología) y cómo lo conoce.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 60,
-   "proximoContacto": "2026-09-11",
-   "interacciones": [
-    {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Alta en la base como inversor. Falta completar perfil, interés y datos de contacto."
+      "id": "vmatias310726",
+      "fechaVisita": "2026-07-31",
+      "propiedad": {
+        "direccion": "Pinto 3575",
+        "localidad": "Saavedra, CABA",
+        "linkHoughton": "",
+        "linkTokko": "",
+        "dropbox": "10 Propiedades Generales / Saavedra / Pinto 3575"
+      },
+      "contacto": {
+        "nombre": "Matías",
+        "telefono": ""
+      },
+      "comentario": "Visita con Matías, vio el 1° y el 2° piso. Le gustó mucho, pidió los planos. Perfil algo inseguro y dijo que iba a consultar con la madre antes de decidir. Contactarlo sin falta el lunes.",
+      "resultado": "positiva",
+      "calificacion": 4,
+      "recontactar": "2026-08-03",
+      "recontactado": false,
+      "calendarEventId": "40ppcpsepdfjsf2472fb6qsuvs",
+      "seguimiento": [
+        {
+          "fecha": "2026-07-31",
+          "nota": "Visita realizada con Matías. Vio 1° y 2° piso de Pinto 3575, le gustó mucho, pidió planos. Perfil inseguro, consulta con la madre. Recontactar sin falta el lunes 3/8."
+        }
+      ],
+      "updatedAt": "2026-07-31T14:54:00.000Z"
     },
     {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
-    }
-   ],
-   "updatedAt": "2026-09-11T17:00:00.000Z"
-  },
-  {
-   "id": "candresklein110926",
-   "nombre": "Andrés Klein",
-   "telefono": "",
-   "email": "",
-   "relacion": "Inversor",
-   "tipos": [
-    "desarrollos",
-    "pozo",
-    "terrenos",
-    "oportunidades"
-   ],
-   "prioridad": "alta",
-   "temas": [
-    "proyectos",
-    "tierras"
-   ],
-   "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso. Pendiente: teléfono, tipo de inversión que busca (ticket, zona, tipología) y cómo lo conoce.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 60,
-   "proximoContacto": "2026-09-11",
-   "interacciones": [
-    {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Alta en la base como inversor. Falta completar perfil, interés y datos de contacto."
+      "id": "vnatacha150826",
+      "fechaVisita": "2026-08-15",
+      "propiedad": {
+        "direccion": "Pinto 3575, 2°",
+        "localidad": "Saavedra, CABA",
+        "linkHoughton": "",
+        "linkTokko": "",
+        "dropbox": "10 Propiedades Generales / Saavedra / Pinto 3575"
+      },
+      "contacto": {
+        "nombre": "Natacha",
+        "telefono": "+5491159967225"
+      },
+      "comentario": "Visita al 2° piso con Natacha, su pareja y unos amigos. Parece que les gustó. Plan: escribirles el lunes 17/8 (feriado) o martes 18/8 para empujar una segunda visita y avanzar hacia la reserva.",
+      "resultado": "positiva",
+      "calificacion": 4,
+      "recontactar": "2026-08-18",
+      "recontactado": false,
+      "calendarEventId": "1qopmb5v6ihbml3isbhfhd0ebk",
+      "seguimiento": [
+        {
+          "fecha": "2026-08-15",
+          "nota": "Visita realizada con Natacha, su pareja y amigos al 2° de Pinto 3575. Les gustó. Recontactar para segunda visita + reserva (lunes 17/8 es feriado, recordatorio armado para el martes 18/8 a las 10)."
+        }
+      ],
+      "updatedAt": "2026-08-15T17:30:00.000Z"
     },
     {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
-    }
-   ],
-   "updatedAt": "2026-09-11T17:00:00.000Z"
-  },
-  {
-   "id": "cjorgelentino110926",
-   "nombre": "Jorge Lentino",
-   "telefono": "",
-   "email": "",
-   "relacion": "Inversor",
-   "tipos": [
-    "desarrollos",
-    "pozo",
-    "terrenos",
-    "oportunidades"
-   ],
-   "prioridad": "alta",
-   "temas": [
-    "proyectos",
-    "tierras"
-   ],
-   "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso. Pendiente: teléfono, tipo de inversión que busca (ticket, zona, tipología) y cómo lo conoce.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 60,
-   "proximoContacto": "2026-09-11",
-   "interacciones": [
-    {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Alta en la base como inversor. Falta completar perfil, interés y datos de contacto."
+      "id": "vmacarena021026",
+      "fechaVisita": "2026-10-02",
+      "propiedad": {
+        "direccion": "A confirmar",
+        "localidad": "",
+        "linkHoughton": "",
+        "linkTokko": "",
+        "dropbox": ""
+      },
+      "contacto": {
+        "nombre": "Macarena (esposa de Gonzalo)",
+        "telefono": "+5491165159821"
+      },
+      "comentario": "Vino Macarena, esposa de Gonzalo. Preguntó por expensas, si hay cochera de cortesía, si hay grupo electrógeno y otras cuestiones. Pendiente: pasarle esas respuestas. Propiedad a confirmar.",
+      "resultado": "positiva",
+      "calificacion": 3,
+      "recontactar": "2026-10-04",
+      "recontactado": false,
+      "calendarEventId": "p97b9c0e0np6omu1knfhh2h7io",
+      "seguimiento": [],
+      "updatedAt": "2026-10-02T16:59:39.000Z"
     },
     {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
-    }
-   ],
-   "updatedAt": "2026-09-11T17:00:00.000Z"
-  },
-  {
-   "id": "ctatoisabelo110926",
-   "nombre": "Tato Isabelo",
-   "telefono": "",
-   "email": "",
-   "relacion": "Inversor",
-   "tipos": [
-    "desarrollos",
-    "pozo",
-    "terrenos",
-    "oportunidades"
-   ],
-   "prioridad": "alta",
-   "temas": [
-    "proyectos",
-    "tierras"
-   ],
-   "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso. Pendiente: teléfono, tipo de inversión que busca (ticket, zona, tipología) y cómo lo conoce.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 60,
-   "proximoContacto": "2026-09-11",
-   "interacciones": [
-    {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Alta en la base como inversor. Falta completar perfil, interés y datos de contacto."
+      "id": "vlucas101026",
+      "fechaVisita": "2026-10-10",
+      "propiedad": {
+        "direccion": "Pinto 3575",
+        "localidad": "Saavedra, CABA",
+        "linkHoughton": "",
+        "linkTokko": "",
+        "dropbox": "10 Propiedades Generales / Saavedra / Pinto 3575"
+      },
+      "contacto": {
+        "nombre": "Lucas Gaeta",
+        "telefono": "+5491171771792"
+      },
+      "comentario": "Visita con Lucas a Pinto 3575. Está muy interesado; tiene que cerrarlo con la madre. En teoría el lunes va a tener definido. Escribirle el lunes 12/10.",
+      "resultado": "positiva",
+      "calificacion": 4,
+      "recontactar": "2026-10-12",
+      "recontactado": false,
+      "calendarEventId": "9650jnbjarlfmi0crj1bknbta0",
+      "seguimiento": [
+        {
+          "fecha": "2026-10-10",
+          "nota": "Visita realizada con Lucas a Pinto 3575. Muy interesado, define con la madre; el lunes 12/10 tendría la decisión. Recontactar el lunes."
+        }
+      ],
+      "updatedAt": "2026-10-10T16:40:00.000Z"
     },
     {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
-    }
-   ],
-   "updatedAt": "2026-09-11T17:00:00.000Z"
-  },
-  {
-   "id": "cadrianweinzettel110926",
-   "nombre": "Adrián Weinzettel",
-   "telefono": "",
-   "email": "",
-   "relacion": "Inversor",
-   "tipos": [
-    "desarrollos",
-    "pozo",
-    "terrenos",
-    "oportunidades"
-   ],
-   "prioridad": "alta",
-   "temas": [
-    "proyectos",
-    "tierras"
-   ],
-   "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso. Pendiente: teléfono, tipo de inversión que busca (ticket, zona, tipología) y cómo lo conoce.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 60,
-   "proximoContacto": "2026-09-11",
-   "interacciones": [
-    {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Alta en la base como inversor. Falta completar perfil, interés y datos de contacto."
+      "id": "vmaria101026",
+      "fechaVisita": "2026-10-10",
+      "propiedad": {
+        "direccion": "Perú 934",
+        "localidad": "Acassuso",
+        "linkHoughton": "",
+        "linkTokko": "",
+        "dropbox": "10 Propiedades Generales / Acassuso / Perú 934"
+      },
+      "contacto": {
+        "nombre": "María Saa",
+        "telefono": "+5491130120977"
+      },
+      "comentario": "Interesado/a en Casa Perú. Hacer seguimiento y estarle encima: recontactar el martes 13/10. Fecha de visita a confirmar.",
+      "resultado": "positiva",
+      "calificacion": 3,
+      "recontactar": "2026-10-13",
+      "recontactado": false,
+      "calendarEventId": "q0p5vnonpdcemve6pia56r7ajg",
+      "seguimiento": [
+        {
+          "fecha": "2026-10-10",
+          "nota": "Santiago pide seguirlo de cerca por Casa Perú; recordatorio el martes 13/10 a las 10."
+        }
+      ],
+      "updatedAt": "2026-10-10T17:20:00.000Z"
     },
     {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
-    }
-   ],
-   "updatedAt": "2026-09-11T17:00:00.000Z"
-  },
-  {
-   "id": "cpolrunco110926",
-   "nombre": "Pol Runco",
-   "telefono": "",
-   "email": "",
-   "relacion": "Inversor",
-   "tipos": [
-    "desarrollos",
-    "pozo",
-    "terrenos",
-    "oportunidades"
-   ],
-   "prioridad": "alta",
-   "temas": [
-    "proyectos",
-    "tierras"
-   ],
-   "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso. Pendiente: teléfono, tipo de inversión que busca (ticket, zona, tipología) y cómo lo conoce.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 60,
-   "proximoContacto": "2026-09-11",
-   "interacciones": [
-    {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Alta en la base como inversor. Falta completar perfil, interés y datos de contacto."
+      "id": "vcamila101026",
+      "fechaVisita": "2026-10-10",
+      "propiedad": {
+        "direccion": "Perú 934",
+        "localidad": "Acassuso",
+        "linkHoughton": "",
+        "linkTokko": "",
+        "dropbox": "10 Propiedades Generales / Acassuso / Perú 934"
+      },
+      "contacto": {
+        "nombre": "Camila",
+        "telefono": "+5492236214092"
+      },
+      "comentario": "Interesado/a en Casa Perú. Hacer seguimiento y estarle encima: recontactar el martes 13/10. Fecha de visita a confirmar.",
+      "resultado": "positiva",
+      "calificacion": 3,
+      "recontactar": "2026-10-13",
+      "recontactado": false,
+      "calendarEventId": "q0p5vnonpdcemve6pia56r7ajg",
+      "seguimiento": [
+        {
+          "fecha": "2026-10-10",
+          "nota": "Santiago pide seguirlo de cerca por Casa Perú; recordatorio el martes 13/10 a las 10."
+        }
+      ],
+      "updatedAt": "2026-10-10T17:20:00.000Z"
     },
     {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
-    }
-   ],
-   "updatedAt": "2026-09-11T17:00:00.000Z"
-  },
-  {
-   "id": "cnorbertogiudice110926",
-   "nombre": "Norberto Giudice",
-   "telefono": "",
-   "email": "",
-   "relacion": "Inversor",
-   "tipos": [
-    "desarrollos",
-    "pozo",
-    "terrenos",
-    "oportunidades"
-   ],
-   "prioridad": "alta",
-   "temas": [
-    "proyectos",
-    "tierras"
-   ],
-   "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso. Pendiente: teléfono, tipo de inversión que busca (ticket, zona, tipología) y cómo lo conoce.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 60,
-   "proximoContacto": "2026-09-11",
-   "interacciones": [
-    {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Alta en la base como inversor. Falta completar perfil, interés y datos de contacto."
+      "id": "vsantiago101026",
+      "fechaVisita": "2026-10-10",
+      "propiedad": {
+        "direccion": "Perú 934",
+        "localidad": "Acassuso",
+        "linkHoughton": "",
+        "linkTokko": "",
+        "dropbox": "10 Propiedades Generales / Acassuso / Perú 934"
+      },
+      "contacto": {
+        "nombre": "Santiago Tatool (productor)",
+        "telefono": "+5491168803401"
+      },
+      "comentario": "Interesado/a en Casa Perú. Hacer seguimiento y estarle encima: recontactar el martes 13/10. Es productor (trae/acompaña interesados). Fecha de visita a confirmar.",
+      "resultado": "positiva",
+      "calificacion": 3,
+      "recontactar": "2026-10-13",
+      "recontactado": false,
+      "calendarEventId": "q0p5vnonpdcemve6pia56r7ajg",
+      "seguimiento": [
+        {
+          "fecha": "2026-10-10",
+          "nota": "Santiago pide seguirlo de cerca por Casa Perú; recordatorio el martes 13/10 a las 10."
+        }
+      ],
+      "updatedAt": "2026-10-10T17:20:00.000Z"
     },
     {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
-    }
-   ],
-   "updatedAt": "2026-09-11T17:00:00.000Z"
-  },
-  {
-   "id": "calejandrorivero110926",
-   "nombre": "Alejandro Rivero",
-   "telefono": "",
-   "email": "",
-   "relacion": "Inversor · rubro hotelero",
-   "tipos": [
-    "desarrollos",
-    "pozo",
-    "terrenos",
-    "oportunidades",
-    "negocios"
-   ],
-   "prioridad": "alta",
-   "temas": [
-    "hoteles",
-    "proyectos",
-    "tierras"
-   ],
-   "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso, anotado como \"Alejandro Hoteles Rivero\" (se interpretó que el hotelero es el rubro, confirmar). Pendiente: teléfono, cómo lo conoce y qué busca (hoteles para comprar/operar, u otro tipo de inversión).",
-   "ultimoContacto": "",
-   "frecuenciaDias": 60,
-   "proximoContacto": "2026-09-11",
-   "interacciones": [
-    {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Alta en la base como inversor del rubro hotelero. Falta completar perfil, interés y datos de contacto."
+      "id": "vpatricia141026",
+      "fechaVisita": "2026-10-14",
+      "propiedad": {
+        "direccion": "Vergara 2251",
+        "localidad": "Florida",
+        "linkHoughton": "",
+        "linkTokko": "",
+        "dropbox": "10 Propiedades Generales / Florida / Vergara 2251"
+      },
+      "contacto": {
+        "nombre": "Patricia",
+        "telefono": "+5491130819974"
+      },
+      "comentario": "Visitó Vergara 2251. Ya vendió su casa de Martínez (tiene la plata disponible). Contactarla e incentivarla a hacer una oferta de compra interesante.",
+      "resultado": "positiva",
+      "calificacion": 3,
+      "recontactar": "2026-10-16",
+      "recontactado": false,
+      "calendarEventId": "a56m0k08k1a2qsmgmu0pi6fsro",
+      "seguimiento": [
+        {
+          "fecha": "2026-10-14",
+          "nota": "Visita a Vergara 2251. Patricia vendió su casa de Martínez; empujarla a hacer una oferta de compra interesante. Recordatorio en Calendar el 16/10 a las 10."
+        }
+      ],
+      "updatedAt": "2026-10-14T16:30:00.000Z"
     },
     {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
+      "id": "vgabriela271026",
+      "fechaVisita": "2026-10-27",
+      "propiedad": {
+        "direccion": "Pinto 3575",
+        "localidad": "Saavedra, CABA",
+        "linkHoughton": "",
+        "linkTokko": "",
+        "dropbox": "10 Propiedades Generales / Saavedra / Pinto 3575"
+      },
+      "contacto": {
+        "nombre": "Gabriela",
+        "telefono": "+5491161495652"
+      },
+      "comentario": "Interesada en Pinto 3575. Santiago pidió llamado con recordatorio y mensaje listo para el lunes 2/11. Falta fecha/detalle de la visita.",
+      "resultado": "positiva",
+      "calificacion": 3,
+      "recontactar": "2026-11-02",
+      "recontactado": false,
+      "calendarEventId": "l8dv3bhob03376cghenisi7kv0",
+      "seguimiento": [
+        {
+          "fecha": "2026-10-27",
+          "nota": "Recordatorio armado para el lunes 2/11 10:00 con mensaje de WhatsApp listo."
+        }
+      ],
+      "updatedAt": "2026-10-27T14:45:00.000Z"
     }
-   ],
-   "updatedAt": "2026-09-11T17:00:00.000Z"
-  },
-  {
-   "id": "cagustinquiroga110926",
-   "nombre": "Agustín Quiroga",
-   "telefono": "",
-   "email": "",
-   "relacion": "Inversor",
-   "tipos": [
-    "desarrollos",
-    "pozo",
-    "terrenos",
-    "oportunidades"
-   ],
-   "prioridad": "alta",
-   "temas": [
-    "proyectos",
-    "tierras"
-   ],
-   "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso. Pendiente: teléfono, tipo de inversión que busca (ticket, zona, tipología) y cómo lo conoce.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 60,
-   "proximoContacto": "2026-09-11",
-   "interacciones": [
+  ],
+  "contactos": [
     {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Alta en la base como inversor. Falta completar perfil, interés y datos de contacto."
+      "id": "cpaula190826",
+      "nombre": "Paula Micele",
+      "telefono": "+5491160232401",
+      "email": "",
+      "relacion": "Mamá de Vito (compañero de Cata) · esposa de Martín Micele · arquitecta",
+      "tipos": [
+        "flipping",
+        "construccion"
+      ],
+      "prioridad": "alta",
+      "temas": [
+        "flipping",
+        "reciclado de unidades",
+        "obra"
+      ],
+      "notas": "Arquitecta, está haciendo flipping por su cuenta. Cruce casual el 19/8. Buen perfil para llevarle unidades a reciclar y para sumarla como socia/ejecutora de obra en flips propios.",
+      "ultimoContacto": "2026-08-19",
+      "frecuenciaDias": 45,
+      "proximoContacto": "2026-10-03",
+      "interacciones": [
+        {
+          "fecha": "2026-08-19",
+          "canal": "encuentro",
+          "nota": "Me la crucé. Está haciendo flipping. Pendiente: pedirle el teléfono y proponerle un café para ver qué está buscando y mostrarle unidades para reciclar."
+        },
+        {
+          "fecha": "2026-08-19",
+          "canal": "nota",
+          "nota": "Datos corregidos: Vito es compañero de Cata; el marido es Martín Micele. Pendiente: copiar el teléfono desde WhatsApp para activar el botón."
+        }
+      ],
+      "updatedAt": "2026-08-19T14:20:00.000Z"
     },
     {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
-    }
-   ],
-   "updatedAt": "2026-09-11T17:00:00.000Z"
-  },
-  {
-   "id": "csolcalfat110926",
-   "nombre": "Sol Calfat",
-   "telefono": "",
-   "email": "",
-   "relacion": "Inversor",
-   "tipos": [
-    "desarrollos",
-    "pozo",
-    "terrenos",
-    "oportunidades"
-   ],
-   "prioridad": "alta",
-   "temas": [
-    "proyectos",
-    "tierras"
-   ],
-   "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso. Pendiente: teléfono, tipo de inversión que busca (ticket, zona, tipología) y cómo lo conoce.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 60,
-   "proximoContacto": "2026-09-11",
-   "interacciones": [
-    {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Alta en la base como inversor. Falta completar perfil, interés y datos de contacto."
+      "id": "cnachosarcchi190826",
+      "nombre": "Nacho Sarcchi",
+      "telefono": "",
+      "email": "",
+      "relacion": "Contacto de negocios · exportador",
+      "tipos": [
+        "negocios",
+        "captaciones"
+      ],
+      "prioridad": "alta",
+      "temas": [
+        "exportación",
+        "Cachafaz",
+        "captaciones para vender"
+      ],
+      "notas": "Me dio bastantes propiedades/cosas para vender. Es exportador (rubro alimentos — confirmar producto exacto). Idea concreta: proponerle exportar Cachafaz. Doble vía: captaciones para vender + negocio de exportación.",
+      "ultimoContacto": "2026-08-19",
+      "frecuenciaDias": 30,
+      "proximoContacto": "2026-09-18",
+      "interacciones": [
+        {
+          "fecha": "2026-08-19",
+          "canal": "encuentro",
+          "nota": "Cruce. Me pasó varias cosas para vender. Pendiente: ordenar el listado de lo que me dio y plantearle la exportación de Cachafaz."
+        }
+      ],
+      "updatedAt": "2026-08-19T12:00:00.000Z"
     },
     {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
-    }
-   ],
-   "updatedAt": "2026-09-11T17:00:00.000Z"
-  },
-  {
-   "id": "cgabrielgliksberg110926",
-   "nombre": "Gabriel Gliksberg",
-   "telefono": "+5491150642935",
-   "email": "",
-   "relacion": "Inversor",
-   "tipos": [
-    "desarrollos",
-    "pozo",
-    "terrenos",
-    "oportunidades"
-   ],
-   "prioridad": "alta",
-   "temas": [
-    "proyectos",
-    "tierras"
-   ],
-   "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso. Pendiente: tipo de inversión que busca (ticket, zona, tipología) y cómo lo conoce.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 60,
-   "proximoContacto": "2026-09-11",
-   "interacciones": [
-    {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Alta en la base como inversor, con teléfono. Falta completar perfil e interés."
+      "id": "cdaniarq190826",
+      "nombre": "Dani (arquitecto)",
+      "telefono": "",
+      "email": "",
+      "relacion": "Hermano de una amiga de Juli · arquitecto",
+      "tipos": [
+        "terrenos",
+        "desarrollos",
+        "construccion"
+      ],
+      "prioridad": "alta",
+      "temas": [
+        "terrenos",
+        "desarrollos"
+      ],
+      "notas": "Busca terrenos para desarrollar. Confirmar zonas y m² objetivo, y si compra él o para un tercero/inversores.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 45,
+      "proximoContacto": "2026-08-19",
+      "interacciones": [
+        {
+          "fecha": "2026-08-19",
+          "canal": "nota",
+          "nota": "Alta en la base. Busca terrenos. Pendiente: conseguir teléfono vía Juli y mandarle los terrenos en cartera."
+        }
+      ],
+      "updatedAt": "2026-08-19T12:00:00.000Z"
     },
     {
-     "fecha": "2026-09-11",
-     "canal": "nota",
-     "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
-    }
-   ],
-   "updatedAt": "2026-09-11T17:00:00.000Z"
-  },
-  {
-   "id": "cpablo101026",
-   "nombre": "Pablo (constructor / desarrollador)",
-   "telefono": "+5491124615407",
-   "email": "",
-   "relacion": "Constructor / desarrollador",
-   "tipos": [
-    "desarrollos",
-    "construccion",
-    "renta"
-   ],
-   "prioridad": "media",
-   "temas": [
-    "departamentos Airbnb",
-    "Gorriti"
-   ],
-   "notas": "Constructor/desarrollador. Departamentos para Airbnb en Gorriti. Pendiente: apellido, cómo lo conoce y qué busca concretamente.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 60,
-   "proximoContacto": "2026-10-10",
-   "interacciones": [
-    {
-     "fecha": "2026-10-10",
-     "canal": "nota",
-     "nota": "Alta en la base con teléfono: constructor/desarrollador, deptos Airbnb en Gorriti."
-    }
-   ],
-   "updatedAt": "2026-10-10T15:00:00.000Z"
-  },
-  {
-   "id": "cmatiaslipman211026",
-   "nombre": "Matías Lipman",
-   "telefono": "+5491168467254",
-   "email": "",
-   "relacion": "Representante de futbolistas — lo conoció porque reservó en Qiub",
-   "tipos": [
-    "oportunidades",
-    "negocios"
-   ],
-   "prioridad": "alta",
-   "temas": [
-    "inversiones de futbolistas",
-    "oportunidades",
-    "Qiub"
-   ],
-   "notas": "Representante de futbolistas. Busca oportunidades de inversión (posible canal para colocar capital de sus representados). Lo conoció porque reservó en Qiub.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 45,
-   "proximoContacto": "2026-10-21",
-   "interacciones": [
-    {
-     "fecha": "2026-10-21",
-     "canal": "nota",
-     "nota": "Alta en la base como destacado: representante de futbolistas, busca oportunidades."
+      "id": "cmatigoni190826",
+      "nombre": "Mati Goñi",
+      "telefono": "",
+      "email": "",
+      "relacion": "Contacto personal",
+      "tipos": [
+        "terrenos",
+        "desarrollos"
+      ],
+      "prioridad": "alta",
+      "temas": [
+        "terrenos"
+      ],
+      "notas": "Busca terrenos. Definir zona, presupuesto y si va por incidencia o por m² vendible.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 45,
+      "proximoContacto": "2026-08-19",
+      "interacciones": [
+        {
+          "fecha": "2026-08-19",
+          "canal": "nota",
+          "nota": "Alta en la base. Busca terrenos. Pendiente: mandarle la cartera de terrenos."
+        }
+      ],
+      "updatedAt": "2026-08-19T12:00:00.000Z"
     },
     {
-     "fecha": "2026-10-21",
-     "canal": "nota",
-     "nota": "Origen del vínculo: reservó en Qiub."
-    }
-   ],
-   "updatedAt": "2026-10-21T18:10:11.000Z"
-  },
-  {
-   "id": "chugoblum211026",
-   "nombre": "Hugo Blum",
-   "telefono": "+5491144747449",
-   "email": "",
-   "relacion": "Inversor",
-   "tipos": [
-    "oportunidades"
-   ],
-   "prioridad": "media",
-   "temas": [
-    "inversiones"
-   ],
-   "notas": "Inversor. Pendiente: cómo lo conoce y qué tipo de inversión busca.",
-   "ultimoContacto": "",
-   "frecuenciaDias": 60,
-   "proximoContacto": "2026-10-21",
-   "interacciones": [
+      "id": "cgabrielsaidman190826",
+      "nombre": "Gabriel Saidman",
+      "telefono": "",
+      "email": "",
+      "relacion": "Inversor",
+      "tipos": [
+        "oportunidades",
+        "flipping",
+        "compraventa"
+      ],
+      "prioridad": "alta",
+      "temas": [
+        "oportunidades",
+        "compras por debajo de mercado"
+      ],
+      "notas": "Siempre está buscando oportunidades. Es el contacto para mandarle todo lo que aparezca por debajo de valor de mercado, sin filtro de tipología.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 30,
+      "proximoContacto": "2026-09-11",
+      "interacciones": [
+        {
+          "fecha": "2026-08-19",
+          "canal": "nota",
+          "nota": "Alta en la base. Mandarle oportunidades apenas aparezcan."
+        },
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Reconfirmado en el listado de inversores del 11/9. Sigue pendiente desde el 19/8: teléfono y mandarle oportunidades."
+        }
+      ],
+      "updatedAt": "2026-09-11T14:30:00.000Z"
+    },
     {
-     "fecha": "2026-10-21",
-     "canal": "nota",
-     "nota": "Alta en la base como inversor, con teléfono."
+      "id": "cgonzachavez190826",
+      "nombre": "Gonza Chávez",
+      "telefono": "",
+      "email": "",
+      "relacion": "Contacto personal",
+      "tipos": [
+        "renta",
+        "compraventa"
+      ],
+      "prioridad": "media",
+      "temas": [
+        "renta",
+        "departamentos"
+      ],
+      "notas": "Estuvo por comprar un departamento para renta y no cerró. Retomar: ver si sigue con la idea, qué presupuesto maneja y mostrarle unidades con buena relación renta/precio.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 60,
+      "proximoContacto": "2026-08-19",
+      "interacciones": [
+        {
+          "fecha": "2026-08-19",
+          "canal": "nota",
+          "nota": "Alta en la base. Estuvo por comprar depto para renta. Pendiente: retomar la charla."
+        }
+      ],
+      "updatedAt": "2026-08-19T12:00:00.000Z"
+    },
+    {
+      "id": "cdanielkrakobsky190826",
+      "nombre": "Daniel Krakobsky",
+      "telefono": "",
+      "email": "",
+      "relacion": "Inversor",
+      "tipos": [
+        "flipping"
+      ],
+      "prioridad": "alta",
+      "temas": [
+        "flipping",
+        "unidades para reciclar"
+      ],
+      "notas": "Hace flipping. Mandarle unidades para reciclar y revender; consultarle también por obras que esté haciendo hoy.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 45,
+      "proximoContacto": "2026-08-19",
+      "interacciones": [
+        {
+          "fecha": "2026-08-19",
+          "canal": "nota",
+          "nota": "Alta en la base. Hace flipping. Pendiente: mandarle unidades para reciclar."
+        }
+      ],
+      "updatedAt": "2026-08-19T12:00:00.000Z"
+    },
+    {
+      "id": "ccharlysuliansky190826",
+      "nombre": "Charly Suliansky",
+      "telefono": "",
+      "email": "",
+      "relacion": "Contacto personal",
+      "tipos": [
+        "oportunidades"
+      ],
+      "prioridad": "media",
+      "temas": [],
+      "notas": "Alta preliminar — completar rubro de interés, tipo de inversión y datos de contacto en el próximo repaso.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 60,
+      "proximoContacto": "2026-08-19",
+      "interacciones": [
+        {
+          "fecha": "2026-08-19",
+          "canal": "nota",
+          "nota": "Alta en la base para no perderlo. Falta completar perfil e interés."
+        }
+      ],
+      "updatedAt": "2026-08-19T12:00:00.000Z"
+    },
+    {
+      "id": "calangoldfarb190826",
+      "nombre": "Alan Goldfarb",
+      "telefono": "",
+      "email": "",
+      "relacion": "Contacto personal",
+      "tipos": [
+        "oportunidades"
+      ],
+      "prioridad": "media",
+      "temas": [],
+      "notas": "Alta preliminar — completar rubro de interés, tipo de inversión y datos de contacto en el próximo repaso.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 60,
+      "proximoContacto": "2026-08-19",
+      "interacciones": [
+        {
+          "fecha": "2026-08-19",
+          "canal": "nota",
+          "nota": "Alta en la base para no perderlo. Falta completar perfil e interés."
+        }
+      ],
+      "updatedAt": "2026-08-19T12:00:00.000Z"
+    },
+    {
+      "id": "cciechocki190826",
+      "nombre": "Ciechocki",
+      "telefono": "",
+      "email": "",
+      "relacion": "Contacto personal",
+      "tipos": [
+        "oportunidades"
+      ],
+      "prioridad": "media",
+      "temas": [],
+      "notas": "Alta preliminar — falta nombre completo, rubro de interés y datos de contacto.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 60,
+      "proximoContacto": "2026-08-19",
+      "interacciones": [
+        {
+          "fecha": "2026-08-19",
+          "canal": "nota",
+          "nota": "Alta en la base para no perderlo. Falta completar nombre e interés."
+        }
+      ],
+      "updatedAt": "2026-08-19T12:00:00.000Z"
+    },
+    {
+      "id": "cnicolasvalota190826",
+      "nombre": "Nicolás Valota",
+      "telefono": "",
+      "email": "",
+      "relacion": "Colega del rubro",
+      "tipos": [
+        "oportunidades",
+        "compraventa",
+        "negocios"
+      ],
+      "prioridad": "media",
+      "temas": [
+        "inversión",
+        "operaciones en conjunto"
+      ],
+      "notas": "Colega. Contacto para inversión: pasarle oportunidades y ver de armar operaciones en conjunto. Pendiente: definir qué tipo de inversión busca (ticket, zona, tipología) y cargar el teléfono.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 60,
+      "proximoContacto": "2026-08-19",
+      "interacciones": [
+        {
+          "fecha": "2026-08-19",
+          "canal": "nota",
+          "nota": "Alta en la base. Colega, contacto para inversión. Pendiente: teléfono y definir qué busca."
+        }
+      ],
+      "updatedAt": "2026-08-19T14:35:00.000Z"
+    },
+    {
+      "id": "cnataliaastiz110926",
+      "nombre": "Natalia Astiz",
+      "telefono": "",
+      "email": "",
+      "relacion": "Inversor",
+      "tipos": [
+        "desarrollos",
+        "pozo",
+        "terrenos",
+        "oportunidades"
+      ],
+      "prioridad": "alta",
+      "temas": [
+        "proyectos",
+        "tierras"
+      ],
+      "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso. Pendiente: teléfono, tipo de inversión que busca (ticket, zona, tipología) y cómo lo conoce.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 60,
+      "proximoContacto": "2026-09-11",
+      "interacciones": [
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Alta en la base como inversor. Falta completar perfil, interés y datos de contacto."
+        },
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
+        }
+      ],
+      "updatedAt": "2026-09-11T17:00:00.000Z"
+    },
+    {
+      "id": "candresklein110926",
+      "nombre": "Andrés Klein",
+      "telefono": "",
+      "email": "",
+      "relacion": "Inversor",
+      "tipos": [
+        "desarrollos",
+        "pozo",
+        "terrenos",
+        "oportunidades"
+      ],
+      "prioridad": "alta",
+      "temas": [
+        "proyectos",
+        "tierras"
+      ],
+      "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso. Pendiente: teléfono, tipo de inversión que busca (ticket, zona, tipología) y cómo lo conoce.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 60,
+      "proximoContacto": "2026-09-11",
+      "interacciones": [
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Alta en la base como inversor. Falta completar perfil, interés y datos de contacto."
+        },
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
+        }
+      ],
+      "updatedAt": "2026-09-11T17:00:00.000Z"
+    },
+    {
+      "id": "cjorgelentino110926",
+      "nombre": "Jorge Lentino",
+      "telefono": "",
+      "email": "",
+      "relacion": "Inversor",
+      "tipos": [
+        "desarrollos",
+        "pozo",
+        "terrenos",
+        "oportunidades"
+      ],
+      "prioridad": "alta",
+      "temas": [
+        "proyectos",
+        "tierras"
+      ],
+      "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso. Pendiente: teléfono, tipo de inversión que busca (ticket, zona, tipología) y cómo lo conoce.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 60,
+      "proximoContacto": "2026-09-11",
+      "interacciones": [
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Alta en la base como inversor. Falta completar perfil, interés y datos de contacto."
+        },
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
+        }
+      ],
+      "updatedAt": "2026-09-11T17:00:00.000Z"
+    },
+    {
+      "id": "ctatoisabelo110926",
+      "nombre": "Tato Isabelo",
+      "telefono": "",
+      "email": "",
+      "relacion": "Inversor",
+      "tipos": [
+        "desarrollos",
+        "pozo",
+        "terrenos",
+        "oportunidades"
+      ],
+      "prioridad": "alta",
+      "temas": [
+        "proyectos",
+        "tierras"
+      ],
+      "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso. Pendiente: teléfono, tipo de inversión que busca (ticket, zona, tipología) y cómo lo conoce.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 60,
+      "proximoContacto": "2026-09-11",
+      "interacciones": [
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Alta en la base como inversor. Falta completar perfil, interés y datos de contacto."
+        },
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
+        }
+      ],
+      "updatedAt": "2026-09-11T17:00:00.000Z"
+    },
+    {
+      "id": "cadrianweinzettel110926",
+      "nombre": "Adrián Weinzettel",
+      "telefono": "",
+      "email": "",
+      "relacion": "Inversor",
+      "tipos": [
+        "desarrollos",
+        "pozo",
+        "terrenos",
+        "oportunidades"
+      ],
+      "prioridad": "alta",
+      "temas": [
+        "proyectos",
+        "tierras"
+      ],
+      "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso. Pendiente: teléfono, tipo de inversión que busca (ticket, zona, tipología) y cómo lo conoce.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 60,
+      "proximoContacto": "2026-09-11",
+      "interacciones": [
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Alta en la base como inversor. Falta completar perfil, interés y datos de contacto."
+        },
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
+        }
+      ],
+      "updatedAt": "2026-09-11T17:00:00.000Z"
+    },
+    {
+      "id": "cpolrunco110926",
+      "nombre": "Pol Runco",
+      "telefono": "",
+      "email": "",
+      "relacion": "Inversor",
+      "tipos": [
+        "desarrollos",
+        "pozo",
+        "terrenos",
+        "oportunidades"
+      ],
+      "prioridad": "alta",
+      "temas": [
+        "proyectos",
+        "tierras"
+      ],
+      "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso. Pendiente: teléfono, tipo de inversión que busca (ticket, zona, tipología) y cómo lo conoce.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 60,
+      "proximoContacto": "2026-09-11",
+      "interacciones": [
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Alta en la base como inversor. Falta completar perfil, interés y datos de contacto."
+        },
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
+        }
+      ],
+      "updatedAt": "2026-09-11T17:00:00.000Z"
+    },
+    {
+      "id": "cnorbertogiudice110926",
+      "nombre": "Norberto Giudice",
+      "telefono": "",
+      "email": "",
+      "relacion": "Inversor",
+      "tipos": [
+        "desarrollos",
+        "pozo",
+        "terrenos",
+        "oportunidades"
+      ],
+      "prioridad": "alta",
+      "temas": [
+        "proyectos",
+        "tierras"
+      ],
+      "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso. Pendiente: teléfono, tipo de inversión que busca (ticket, zona, tipología) y cómo lo conoce.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 60,
+      "proximoContacto": "2026-09-11",
+      "interacciones": [
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Alta en la base como inversor. Falta completar perfil, interés y datos de contacto."
+        },
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
+        }
+      ],
+      "updatedAt": "2026-09-11T17:00:00.000Z"
+    },
+    {
+      "id": "calejandrorivero110926",
+      "nombre": "Alejandra Riveiro",
+      "telefono": "+5491155787778",
+      "email": "",
+      "relacion": "Inversora · hotelera",
+      "tipos": [
+        "desarrollos",
+        "pozo",
+        "terrenos",
+        "oportunidades",
+        "negocios"
+      ],
+      "prioridad": "alta",
+      "temas": [
+        "hoteles",
+        "proyectos",
+        "tierras"
+      ],
+      "notas": "Hotelera: tiene varios hoteles (Méndez, Tigre, etc.). Inversora del listado para ofrecerle proyectos (desarrollos / pozo); confirmar si además compra tierras. Pendiente: cómo la conoce y qué busca hoy (hoteles para comprar/operar u otra inversión).",
+      "ultimoContacto": "",
+      "frecuenciaDias": 60,
+      "proximoContacto": "2026-09-11",
+      "interacciones": [
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Alta en la base como inversor del rubro hotelero. Falta completar perfil, interés y datos de contacto."
+        },
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
+        },
+        {
+          "fecha": "2026-11-26",
+          "canal": "nota",
+          "nota": "Corregido el nombre (antes 'Alejandro Rivero') → Alejandra Riveiro. Hotelera con varios hoteles (Méndez, Tigre, etc.). Cargado teléfono."
+        }
+      ],
+      "updatedAt": "2026-11-26T12:00:00.000Z"
+    },
+    {
+      "id": "cagustinquiroga110926",
+      "nombre": "Agustín Quiroga",
+      "telefono": "",
+      "email": "",
+      "relacion": "Inversor",
+      "tipos": [
+        "desarrollos",
+        "pozo",
+        "terrenos",
+        "oportunidades"
+      ],
+      "prioridad": "alta",
+      "temas": [
+        "proyectos",
+        "tierras"
+      ],
+      "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso. Pendiente: teléfono, tipo de inversión que busca (ticket, zona, tipología) y cómo lo conoce.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 60,
+      "proximoContacto": "2026-09-11",
+      "interacciones": [
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Alta en la base como inversor. Falta completar perfil, interés y datos de contacto."
+        },
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
+        }
+      ],
+      "updatedAt": "2026-09-11T17:00:00.000Z"
+    },
+    {
+      "id": "csolcalfat110926",
+      "nombre": "Sol Calfat",
+      "telefono": "",
+      "email": "",
+      "relacion": "Inversor",
+      "tipos": [
+        "desarrollos",
+        "pozo",
+        "terrenos",
+        "oportunidades"
+      ],
+      "prioridad": "alta",
+      "temas": [
+        "proyectos",
+        "tierras"
+      ],
+      "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso. Pendiente: teléfono, tipo de inversión que busca (ticket, zona, tipología) y cómo lo conoce.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 60,
+      "proximoContacto": "2026-09-11",
+      "interacciones": [
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Alta en la base como inversor. Falta completar perfil, interés y datos de contacto."
+        },
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
+        }
+      ],
+      "updatedAt": "2026-09-11T17:00:00.000Z"
+    },
+    {
+      "id": "cgabrielgliksberg110926",
+      "nombre": "Gabriel Gliksberg",
+      "telefono": "+5491150642935",
+      "email": "",
+      "relacion": "Inversor",
+      "tipos": [
+        "desarrollos",
+        "pozo",
+        "terrenos",
+        "oportunidades"
+      ],
+      "prioridad": "alta",
+      "temas": [
+        "proyectos",
+        "tierras"
+      ],
+      "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso. Pendiente: tipo de inversión que busca (ticket, zona, tipología) y cómo lo conoce.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 60,
+      "proximoContacto": "2026-09-11",
+      "interacciones": [
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Alta en la base como inversor, con teléfono. Falta completar perfil e interés."
+        },
+        {
+          "fecha": "2026-09-11",
+          "canal": "nota",
+          "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
+        }
+      ],
+      "updatedAt": "2026-09-11T17:00:00.000Z"
+    },
+    {
+      "id": "cpablo101026",
+      "nombre": "Pablo (constructor / desarrollador)",
+      "telefono": "+5491124615407",
+      "email": "",
+      "relacion": "Constructor / desarrollador",
+      "tipos": [
+        "desarrollos",
+        "construccion",
+        "renta"
+      ],
+      "prioridad": "media",
+      "temas": [
+        "departamentos Airbnb",
+        "Gorriti"
+      ],
+      "notas": "Constructor/desarrollador. Departamentos para Airbnb en Gorriti. Pendiente: apellido, cómo lo conoce y qué busca concretamente.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 60,
+      "proximoContacto": "2026-10-10",
+      "interacciones": [
+        {
+          "fecha": "2026-10-10",
+          "canal": "nota",
+          "nota": "Alta en la base con teléfono: constructor/desarrollador, deptos Airbnb en Gorriti."
+        }
+      ],
+      "updatedAt": "2026-10-10T15:00:00.000Z"
+    },
+    {
+      "id": "cmatiaslipman211026",
+      "nombre": "Matías Lipman",
+      "telefono": "+5491168467254",
+      "email": "",
+      "relacion": "Representante de futbolistas — lo conoció porque reservó en Qiub",
+      "tipos": [
+        "oportunidades",
+        "negocios"
+      ],
+      "prioridad": "alta",
+      "temas": [
+        "inversiones de futbolistas",
+        "oportunidades",
+        "Qiub"
+      ],
+      "notas": "Representante de futbolistas. Busca oportunidades de inversión (posible canal para colocar capital de sus representados). Lo conoció porque reservó en Qiub.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 45,
+      "proximoContacto": "2026-10-21",
+      "interacciones": [
+        {
+          "fecha": "2026-10-21",
+          "canal": "nota",
+          "nota": "Alta en la base como destacado: representante de futbolistas, busca oportunidades."
+        },
+        {
+          "fecha": "2026-10-21",
+          "canal": "nota",
+          "nota": "Origen del vínculo: reservó en Qiub."
+        }
+      ],
+      "updatedAt": "2026-10-21T18:10:11.000Z"
+    },
+    {
+      "id": "chugoblum211026",
+      "nombre": "Hugo Blum",
+      "telefono": "+5491144747449",
+      "email": "",
+      "relacion": "Inversor",
+      "tipos": [
+        "oportunidades"
+      ],
+      "prioridad": "media",
+      "temas": [
+        "inversiones"
+      ],
+      "notas": "Inversor. Pendiente: cómo lo conoce y qué tipo de inversión busca.",
+      "ultimoContacto": "",
+      "frecuenciaDias": 60,
+      "proximoContacto": "2026-10-21",
+      "interacciones": [
+        {
+          "fecha": "2026-10-21",
+          "canal": "nota",
+          "nota": "Alta en la base como inversor, con teléfono."
+        }
+      ],
+      "updatedAt": "2026-10-21T18:09:49.000Z"
     }
-   ],
-   "updatedAt": "2026-10-21T18:09:49.000Z"
-  }
- ],
- "updatedAt": "2026-10-27T14:45:00.000Z"
+  ],
+  "updatedAt": "2026-11-26T12:00:00.000Z"
 }
