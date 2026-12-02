@@ -302,6 +302,34 @@
     }
    ],
    "updatedAt": "2026-10-27T14:45:00.000Z"
+  },
+  {
+   "id": "vsantiago021226",
+   "fechaVisita": "2026-12-02",
+   "propiedad": {
+    "direccion": "Pinto 3575",
+    "localidad": "Saavedra, CABA",
+    "linkHoughton": "",
+    "linkTokko": "",
+    "dropbox": "10 Propiedades Generales / Saavedra / Pinto 3575"
+   },
+   "contacto": {
+    "nombre": "Santiago (consulta por Pinto)",
+    "telefono": "+5491161348656"
+   },
+   "comentario": "Consulta por Pinto 3575. Pendiente: enviarle la ficha de Pinto y buscar otra propiedad que le pueda cuadrar entre Saavedra y Vicente López. Aún sin visita.",
+   "resultado": "positiva",
+   "calificacion": 3,
+   "recontactar": "2026-12-04",
+   "recontactado": false,
+   "calendarEventId": "t5gnsufbc8o3s4pmnrube807rs",
+   "seguimiento": [
+    {
+     "fecha": "2026-12-02",
+     "nota": "Pide ficha de Pinto 3575 + otra opción de Saavedra a Vicente López. Recordatorio 4/12 10:00."
+    }
+   ],
+   "updatedAt": "2026-12-02T23:05:00.000Z"
   }
  ],
  "contactos": [
@@ -1091,5 +1119,5 @@
    "updatedAt": "2026-10-21T18:09:49.000Z"
   }
  ],
- "updatedAt": "2026-10-27T14:45:00.000Z"
+ "updatedAt": "2026-12-02T23:05:00.000Z"
 }
