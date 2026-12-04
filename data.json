@@ -1089,7 +1089,35 @@
     }
    ],
    "updatedAt": "2026-10-21T18:09:49.000Z"
+  },
+  {
+   "id": "cpauladedios041226",
+   "nombre": "Paula de Dios",
+   "telefono": "+5491157743378",
+   "email": "",
+   "relacion": "Oferente de Libertad",
+   "tipos": [
+    "oportunidades",
+    "compraventa"
+   ],
+   "prioridad": "media",
+   "temas": [
+    "Libertad",
+    "inversión"
+   ],
+   "notas": "Oferente de Libertad. Es para invertir. Pendiente: qué ofrece exactamente y cómo la conoce.",
+   "ultimoContacto": "",
+   "frecuenciaDias": 60,
+   "proximoContacto": "2026-12-04",
+   "interacciones": [
+    {
+     "fecha": "2026-12-04",
+     "canal": "nota",
+     "nota": "Alta en la base: oferente de Libertad, para invertir. Con teléfono."
+    }
+   ],
+   "updatedAt": "2026-12-04T12:00:00.000Z"
   }
  ],
- "updatedAt": "2026-10-27T14:45:00.000Z"
+ "updatedAt": "2026-12-04T12:00:00.000Z"
 }
