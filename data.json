@@ -130,10 +130,15 @@
    "resultado": "positiva",
    "calificacion": 3,
    "recontactar": "2026-10-04",
-   "recontactado": false,
+   "recontactado": true,
    "calendarEventId": "p97b9c0e0np6omu1knfhh2h7io",
-   "seguimiento": [],
-   "updatedAt": "2026-10-02T16:59:39.000Z"
+   "seguimiento": [
+    {
+     "fecha": "2026-12-12",
+     "nota": "Descartado por Santiago: no se recontacta."
+    }
+   ],
+   "updatedAt": "2026-12-12T12:00:00.000Z"
   },
   {
    "id": "vlucas101026",
@@ -153,15 +158,19 @@
    "resultado": "positiva",
    "calificacion": 4,
    "recontactar": "2026-10-12",
-   "recontactado": false,
+   "recontactado": true,
    "calendarEventId": "9650jnbjarlfmi0crj1bknbta0",
    "seguimiento": [
     {
      "fecha": "2026-10-10",
      "nota": "Visita realizada con Lucas a Pinto 3575. Muy interesado, define con la madre; el lunes 12/10 tendría la decisión. Recontactar el lunes."
+    },
+    {
+     "fecha": "2026-12-12",
+     "nota": "Descartado por Santiago: no se recontacta."
     }
    ],
-   "updatedAt": "2026-10-10T16:40:00.000Z"
+   "updatedAt": "2026-12-12T12:00:00.000Z"
   },
   {
    "id": "vmaria101026",
@@ -181,15 +190,19 @@
    "resultado": "positiva",
    "calificacion": 3,
    "recontactar": "2026-10-13",
-   "recontactado": false,
+   "recontactado": true,
    "calendarEventId": "q0p5vnonpdcemve6pia56r7ajg",
    "seguimiento": [
     {
      "fecha": "2026-10-10",
      "nota": "Santiago pide seguirlo de cerca por Casa Perú; recordatorio el martes 13/10 a las 10."
+    },
+    {
+     "fecha": "2026-12-12",
+     "nota": "Descartado por Santiago: no se recontacta."
     }
    ],
-   "updatedAt": "2026-10-10T17:20:00.000Z"
+   "updatedAt": "2026-12-12T12:00:00.000Z"
   },
   {
    "id": "vcamila101026",
@@ -209,15 +222,19 @@
    "resultado": "positiva",
    "calificacion": 3,
    "recontactar": "2026-10-13",
-   "recontactado": false,
+   "recontactado": true,
    "calendarEventId": "q0p5vnonpdcemve6pia56r7ajg",
    "seguimiento": [
     {
      "fecha": "2026-10-10",
      "nota": "Santiago pide seguirlo de cerca por Casa Perú; recordatorio el martes 13/10 a las 10."
+    },
+    {
+     "fecha": "2026-12-12",
+     "nota": "Descartado por Santiago: no se recontacta."
     }
    ],
-   "updatedAt": "2026-10-10T17:20:00.000Z"
+   "updatedAt": "2026-12-12T12:00:00.000Z"
   },
   {
    "id": "vsantiago101026",
@@ -237,15 +254,19 @@
    "resultado": "positiva",
    "calificacion": 3,
    "recontactar": "2026-10-13",
-   "recontactado": false,
+   "recontactado": true,
    "calendarEventId": "q0p5vnonpdcemve6pia56r7ajg",
    "seguimiento": [
     {
      "fecha": "2026-10-10",
      "nota": "Santiago pide seguirlo de cerca por Casa Perú; recordatorio el martes 13/10 a las 10."
+    },
+    {
+     "fecha": "2026-12-12",
+     "nota": "Descartado por Santiago: no se recontacta."
     }
    ],
-   "updatedAt": "2026-10-10T17:20:00.000Z"
+   "updatedAt": "2026-12-12T12:00:00.000Z"
   },
   {
    "id": "vpatricia141026",
@@ -265,15 +286,19 @@
    "resultado": "positiva",
    "calificacion": 3,
    "recontactar": "2026-10-16",
-   "recontactado": false,
+   "recontactado": true,
    "calendarEventId": "a56m0k08k1a2qsmgmu0pi6fsro",
    "seguimiento": [
     {
      "fecha": "2026-10-14",
      "nota": "Visita a Vergara 2251. Patricia vendió su casa de Martínez; empujarla a hacer una oferta de compra interesante. Recordatorio en Calendar el 16/10 a las 10."
+    },
+    {
+     "fecha": "2026-12-12",
+     "nota": "Descartado por Santiago: no se recontacta."
     }
    ],
-   "updatedAt": "2026-10-14T16:30:00.000Z"
+   "updatedAt": "2026-12-12T12:00:00.000Z"
   },
   {
    "id": "vgabriela271026",
@@ -293,15 +318,19 @@
    "resultado": "positiva",
    "calificacion": 3,
    "recontactar": "2026-11-02",
-   "recontactado": false,
+   "recontactado": true,
    "calendarEventId": "l8dv3bhob03376cghenisi7kv0",
    "seguimiento": [
     {
      "fecha": "2026-10-27",
      "nota": "Recordatorio armado para el lunes 2/11 10:00 con mensaje de WhatsApp listo."
+    },
+    {
+     "fecha": "2026-12-12",
+     "nota": "Descartado por Santiago: no se recontacta."
     }
    ],
-   "updatedAt": "2026-10-27T14:45:00.000Z"
+   "updatedAt": "2026-12-12T12:00:00.000Z"
   },
   {
    "id": "vsantiago021226",
@@ -1119,5 +1148,5 @@
    "updatedAt": "2026-10-21T18:09:49.000Z"
   }
  ],
- "updatedAt": "2026-12-02T23:05:00.000Z"
+ "updatedAt": "2026-12-12T12:00:00.000Z"
 }
