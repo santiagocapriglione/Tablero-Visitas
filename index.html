@@ -83,6 +83,9 @@ main{max-width:760px;margin:0 auto;padding:14px 14px 60px;}
 .seg{margin-top:7px;border-left:2px solid #E4E0DA;padding-left:9px;}
 .seg div{font-size:12px;color:var(--gy);margin-bottom:3px;}
 .seg b{font-family:'DM Mono',monospace;font-size:10.5px;color:var(--md);margin-right:5px;}
+.stat.s-cold{border-bottom-color:var(--re);}
+.etSel{margin-left:auto;font-size:11px;font-family:var(--bf);border:1px solid;border-radius:14px;background:var(--wh);padding:3px 6px;font-weight:600;}
+.noAcc{color:var(--am);font-size:12px;margin-top:8px;}
 .recTag{font-size:11px;font-family:'DM Mono',monospace;margin-top:6px;color:var(--am);}
 .recTag.done{color:var(--ok);}
 .recTag.late{color:var(--re);font-weight:600;}
@@ -172,7 +175,7 @@ main{max-width:760px;margin:0 auto;padding:14px 14px 60px;}
 </main>
 <script>
 const LSK='tv_local', LSKC='tv_local_c';
-let DATA={visitas:[],contactos:[]}, FIL='todas', Q='', TAB='visitas', CFIL='todos', CQ='';
+let DATA={visitas:[],contactos:[]}, FIL='abiertas', Q='', TAB='visitas', CFIL='todos', CQ='';
 const COPEN=new Set();
 
 const hoy=()=>new Date().toISOString().slice(0,10);
@@ -192,36 +195,43 @@ function merged(){
   });
 }
 
+const ETAPAS=[['nueva','Nueva','#3F6E8C'],['esperando','Esperando decisión','#D9A13B'],['segunda','Segunda visita','#6E5A8C'],['negociacion','En negociación','#5A8A5A'],['descartada','Descartada','#8A8A8A']];
+const etapaOf=k=>ETAPAS.find(e=>e[0]===k)||ETAPAS[0];
+const etapaV=v=>v.etapa||(v.recontactado?'descartada':'nueva');
+const abierta=v=>etapaV(v)!=='descartada';
+const novedad=v=>[v.fechaVisita||'',...(v.seguimiento||[]).map(s=>s.fecha||'')].sort().pop();
+const sinNov=v=>{const n=novedad(v);return n?Math.round((new Date(hoy()+'T12:00:00Z')-new Date(n+'T12:00:00Z'))/864e5):0;};
+
 function render(){
   const vs=merged();
   const today=hoy();
-  // stats
-  const pos=vs.filter(v=>v.resultado==='positiva').length;
-  const pend=vs.filter(v=>v.recontactar&&!v.recontactado).length;
-  document.getElementById('stats').innerHTML=
-    '<div class="stat"><b>'+vs.length+'</b><span>Visitas</span></div>'+
-    '<div class="stat s-pos"><b>'+pos+'</b><span>Positivas</span></div>'+
-    '<div class="stat s-rec"><b>'+pend+'</b><span>A recontactar</span></div>';
-  // recontactos panel: pendientes con fecha <= hoy+2
+  const ab=vs.filter(abierta);
   const lim=new Date(Date.now()+2*864e5).toISOString().slice(0,10);
-  const recs=vs.filter(v=>v.recontactar&&!v.recontactado&&v.recontactar<=lim).sort((a,b)=>a.recontactar<b.recontactar?-1:1);
-  let rp='<h2>Recontactos pendientes</h2>';
-  if(!recs.length) rp+='<div id="recEmpty">Nada pendiente por ahora ✓</div>';
-  else rp+=recs.map(v=>{
-    const late=v.recontactar<today;
+  const due=ab.filter(v=>v.proximaAccion?.fecha&&v.proximaAccion.fecha<=lim).sort((a,b)=>a.proximaAccion.fecha<b.proximaAccion.fecha?-1:1);
+  const sinAcc=ab.filter(v=>!v.proximaAccion?.fecha);
+  const frias=ab.filter(v=>sinNov(v)>=7);
+  document.getElementById('stats').innerHTML=
+    '<div class="stat"><b>'+ab.length+'</b><span>Abiertas</span></div>'+
+    '<div class="stat s-rec"><b>'+due.length+'</b><span>Para hoy / vencidas</span></div>'+
+    '<div class="stat s-cold"><b>'+frias.length+'</b><span>Sin novedad 7d+</span></div>';
+  let rp='<h2>Qué toca ahora</h2>';
+  if(!due.length&&!sinAcc.length) rp+='<div id="recEmpty">Todo al día ✓</div>';
+  rp+=due.map(v=>{
+    const f=v.proximaAccion.fecha, late=f<today;
     const link=wa(v.contacto?.telefono,v.contacto?.nombre,v.propiedad?.direccion);
-    return '<div class="recItem"><div class="recInfo"><b>'+esc(v.contacto?.nombre||'—')+'</b><span>'+esc(v.propiedad?.direccion||'')+'</span><span class="recDue'+(late?' late':'')+'">'+(late?'vencido · ':'')+fmt(v.recontactar)+'</span></div>'+
+    return '<div class="recItem"><div class="recInfo"><b>'+esc(v.contacto?.nombre||'—')+' · '+esc(v.propiedad?.direccion||'')+'</b><span>'+esc(v.proximaAccion.texto||'Seguimiento')+'</span><span class="recDue'+(late?' late':'')+'">'+(late?'vencido · ':'')+fmt(f)+'</span></div>'+
       (link?'<a class="waBtn" href="'+link+'" target="_blank">WhatsApp</a>':'<span class="waBtn dis">sin tel.</span>')+
-      '<button class="okBtn" onclick="markDone(\''+v.id+'\')">✓</button></div>';
+      '<button class="okBtn" onclick="doneAccion(\''+v.id+'\')">✓ Hecho</button></div>';
   }).join('');
+  if(sinAcc.length) rp+='<div class="noAcc">⚠ '+sinAcc.length+' abierta'+(sinAcc.length>1?'s':'')+' sin próxima acción: '+sinAcc.map(v=>esc((v.contacto?.nombre||'—').split(' ')[0])).join(', ')+'</div>';
   document.getElementById('recPanel').innerHTML=rp;
-  // filters
-  const chips=[['todas','Todas'],['positiva','Positivas'],['neutra','Neutras'],['negativa','Negativas'],['pend','A recontactar']];
+
+  const chips=[['abiertas','Abiertas'],...ETAPAS.map(e=>[e[0],e[1]]),['frias','Sin novedad'],['todas','Todas']];
   document.getElementById('filters').innerHTML=chips.map(([k,t])=>'<button class="chip'+(FIL===k?' on':'')+'" onclick="setFil(\''+k+'\')">'+t+'</button>').join('');
-  // list grouped by property
   let fv=vs.filter(v=>{
-    if(FIL==='pend'&&!(v.recontactar&&!v.recontactado))return false;
-    if(['positiva','neutra','negativa'].includes(FIL)&&v.resultado!==FIL)return false;
+    if(FIL==='abiertas'&&!abierta(v))return false;
+    if(FIL==='frias'&&!(abierta(v)&&sinNov(v)>=7))return false;
+    if(ETAPAS.some(e=>e[0]===FIL)&&etapaV(v)!==FIL)return false;
     if(Q){const h=((v.propiedad?.direccion||'')+' '+(v.propiedad?.localidad||'')+' '+(v.contacto?.nombre||'')+' '+(v.comentario||'')).toLowerCase();if(!h.includes(Q))return false;}
     return true;
   });
@@ -244,13 +254,17 @@ function render(){
       g.map(v=>{
         const link=wa(v.contacto?.telefono,v.contacto?.nombre,p.direccion);
         const stars=v.resultado==='positiva'?'<span class="stars" data-id="'+v.id+'">'+[1,2,3,4,5].map(i=>'<span data-n="'+i+'" class="'+(i<=(v.calificacion||0)?'':'off')+'">★</span>').join('')+'</span>':'';
+        const et=etapaV(v), ec=etapaOf(et)[2];
+        const sel='<select class="etSel" style="border-color:'+ec+';color:'+ec+'" onchange="setEtapa(\''+v.id+'\',this.value)">'+ETAPAS.map(e=>'<option value="'+e[0]+'"'+(e[0]===et?' selected':'')+'>'+e[1]+'</option>').join('')+'</select>';
         let rec='';
-        if(v.recontactar){
-          if(v.recontactado)rec='<div class="recTag done">✓ recontactado</div>';
-          else rec='<div class="recTag'+(v.recontactar<today?' late':'')+'">recontactar '+fmt(v.recontactar)+(v.recontactar<today?' · vencido':'')+'</div>';
+        if(abierta(v)){
+          const pa=v.proximaAccion;
+          if(pa?.fecha){const late=pa.fecha<today;rec='<div class="recTag'+(late?' late':'')+'">→ '+esc(pa.texto||'Seguimiento')+' · '+fmt(pa.fecha)+(late?' · vencido':'')+'</div>';}
+          else rec='<div class="recTag late">→ sin próxima acción</div>';
+          const sn=sinNov(v);if(sn>=7)rec+='<div class="recTag">sin novedad hace '+sn+' días</div>';
         }
         const seg=(v.seguimiento||[]).length>1?'<div class="seg">'+v.seguimiento.map(s=>'<div><b>'+fmt(s.fecha)+'</b>'+esc(s.nota)+'</div>').join('')+'</div>':'';
-        return '<div class="vis"><div class="visTop"><span class="visDate">'+fmt(v.fechaVisita)+'</span><span class="badge b-'+esc(v.resultado||'neutra')+'">'+esc(v.resultado||'')+'</span>'+stars+'</div>'+
+        return '<div class="vis"><div class="visTop"><span class="visDate">'+fmt(v.fechaVisita)+'</span><span class="badge b-'+esc(v.resultado||'neutra')+'">'+esc(v.resultado||'')+'</span>'+stars+sel+'</div>'+
           '<div class="visName">'+esc(v.contacto?.nombre||'—')+(link?' <a class="waBtn" style="padding:4px 9px" href="'+link+'" target="_blank">wa</a>':'')+'</div>'+
           '<div class="visCom">'+esc(v.comentario||'')+'</div>'+seg+rec+'</div>';
       }).join('')+'</div>';
@@ -261,7 +275,9 @@ function render(){
   }));
 }
 window.setFil=k=>{FIL=k;render();};
-window.markDone=id=>{saveLocal(id,{recontactado:true});render();};
+const visById=id=>merged().find(v=>v.id===id);
+window.setEtapa=(id,et)=>{const v=visById(id);if(!v)return;const patch={etapa:et,seguimiento:[...(v.seguimiento||[]),{fecha:hoy(),nota:'Etapa → '+etapaOf(et)[1]}]};if(et==='descartada'){patch.proximaAccion=null;patch.recontactado=true;}saveLocal(id,patch);render();};
+window.doneAccion=id=>{const v=visById(id);if(!v)return;saveLocal(id,{proximaAccion:null,seguimiento:[...(v.seguimiento||[]),{fecha:hoy(),nota:'Hecho: '+(v.proximaAccion?.texto||'seguimiento')}]});render();};
 window.copyDbx=(btn,path)=>{navigator.clipboard.writeText(path).then(()=>{btn.textContent='copiado ✓';setTimeout(()=>btn.textContent='Dropbox ⧉',1500);});};
 document.getElementById('q').addEventListener('input',e=>{Q=e.target.value.trim().toLowerCase();render();});
 

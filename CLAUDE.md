@@ -16,23 +16,30 @@ El audio llega por la app de Claude del celular (o texto). Flujo, gastando míni
    - `linkHoughton`: link de la ficha en pablohoughton.com.ar si se conoce.
    - `dropbox`: ruta convención `10 Propiedades Generales / {Localidad} / {Dirección}` (Dropbox se consulta siempre vía web/navegador, no hay carpeta local).
    - `telefono` del contacto: si no lo dijo, buscarlo en WhatsApp/Tokko solo si Santiago lo pide o si hace falta para el recordatorio; el botón WhatsApp del tablero lo necesita en formato internacional `+549...`.
-5. **Si el resultado es positivo → recordatorio a 48hs:**
-   - `recontactar` = fecha de la visita + 2 días, `recontactado` = false.
-   - Crear evento en Google Calendar (MCP de Calendar): título `Recontactar {nombre} — {dirección}`, fecha `recontactar` a las 10:00 (30 min), con recordatorio popup, y en la descripción el link `https://wa.me/{telefono sin +}?text={saludo breve mencionando la propiedad}` + el comentario de la visita. Guardar el id del evento en `calendarEventId`.
-   - El tablero además muestra el panel "Recontactos pendientes" con botón de WhatsApp a un tap — el mensaje lo manda SIEMPRE Santiago desde su WhatsApp (nunca automatizar el envío: riesgo de ban y la negociación es 100% manual de Santiago).
+5. **Etapa y próxima acción (obligatorio en toda visita abierta):**
+   - `etapa`: `nueva` | `esperando` (esperando decisión) | `segunda` (segunda visita) | `negociacion` | `descartada`. Visita nueva = `nueva`.
+   - `proximaAccion`: `{fecha, texto}` — UNA sola acción concreta con fecha (ej. "Escribirle por la seña", 2026-12-15). Positiva sin fecha dicha → hoy + 2 días. Neutra/negativa → `descartada` salvo que Santiago pida seguirla.
+   - Calendario: un solo evento por visita abierta (título `{acción} — {nombre} · {dirección}`, 10:00, 30 min, popup, link `wa.me` en la descripción), id en `calendarEventId`. Al cambiar la acción, actualizar ese evento; al descartar, borrarlo y vaciar `calendarEventId`.
+   - El mensaje de WhatsApp lo manda SIEMPRE Santiago (nunca automatizar el envío).
 6. Actualizar `updatedAt` de la visita y del root (ISO completo).
 7. Commitear y pushear para que el tablero online se actualice.
-8. Confirmarle en 2-3 líneas qué se registró y, si quedaron recontactos vencidos o para hoy/mañana, listárselos al final ("Ojo: tenés que recontactar a…").
+8. Confirmar en 2-3 líneas qué se registró y listar lo que toca hoy/vencido ("Ojo: tenés que…").
 
-## Cuando Santiago avisa que ya recontactó a alguien
+## Comandos rápidos por audio/texto
 
-Marcar `recontactado: true`, agregar entrada a `seguimiento` con lo conversado, actualizar `updatedAt`, pushear. Si de la charla sale una negociación (oferta), sugerirle pasarla al Tablero de Negociaciones — no duplicar acá.
+- "Descartá a X" → `etapa: descartada`, `proximaAccion: null`, nota en `seguimiento`, borrar evento de calendario.
+- "Ya le escribí a X / habló X" → nota en `seguimiento` con lo conversado y pedirle (o inferir) la nueva `etapa` + `proximaAccion`. Nunca dejar una visita abierta sin próxima acción.
+- "Pasó a negociación" → `etapa: negociacion` y sugerir cargarla en el Tablero de Negociaciones (no duplicar acá).
 
-## Chequeo de recontactos (mínimo costo de tokens)
+## Resumen semanal (lunes)
 
-- La app calcula y muestra sola los recontactos pendientes/vencidos → costo cero.
-- Claude NO necesita monitoreo programado: en cada interacción sobre este tablero, tras cargar `data.json`, mencionar los recontactos de hoy y los vencidos.
-- El recordatorio proactivo lo da Google Calendar (evento creado en el paso 5), que le suena en el celular sin gastar tokens.
+Al abrir el tablero un lunes (o si Santiago pide "repaso"): listar visitas abiertas ordenadas por días sin novedad (`seguimiento` más reciente o `fechaVisita`), marcar las de 7+ días, y proponer por cada una la próxima acción. Si Santiago lo pide, ofrecer un evento recurrente de Calendar para ese repaso.
+
+## Chequeo de pendientes (mínimo costo de tokens)
+
+- La app muestra sola el panel "Qué toca ahora" (acciones vencidas o de ≤2 días), las abiertas sin próxima acción y las de 7+ días sin novedad → costo cero.
+- En cada interacción, tras cargar `data.json`, mencionar lo vencido/de hoy y las abiertas sin próxima acción.
+- En el tablero Santiago puede cambiar la etapa y marcar "✓ Hecho" desde el celular (se guarda local y se mezcla con `data.json` por `updatedAt`); Claude lo consolida cuando él mande el audio.
 
 ## Schema de visita
 
@@ -45,15 +52,15 @@ Marcar `recontactado: true`, agregar entrada a `seguimiento` con lo conversado, 
  "comentario": "",
  "resultado": "positiva|neutra|negativa",
  "calificacion": 0,
- "recontactar": "YYYY-MM-DD",
- "recontactado": false,
+ "etapa": "nueva|esperando|segunda|negociacion|descartada",
+ "proximaAccion": { "fecha": "YYYY-MM-DD", "texto": "" },
  "calendarEventId": "",
  "seguimiento": [{ "fecha": "YYYY-MM-DD", "nota": "" }],
  "updatedAt": "ISO"
 }
 ```
 
-`calificacion` solo aplica a visitas positivas (1-5). `recontactar` vacío en neutras/negativas salvo que Santiago pida seguimiento igual.
+`calificacion` solo aplica a visitas positivas (1-5). `proximaAccion` es `null` si la visita está descartada. Los campos viejos `recontactar`/`recontactado` quedaron obsoletos (la app los usa solo como respaldo para visitas sin `etapa`).
 
 ---
 
