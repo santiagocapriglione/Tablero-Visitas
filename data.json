@@ -18,15 +18,19 @@
    "resultado": "neutra",
    "calificacion": 0,
    "recontactar": "2026-07-27",
-   "recontactado": false,
-   "calendarEventId": "o920b4jajo6848m7d2573m2nts",
+   "recontactado": true,
+   "calendarEventId": "",
    "seguimiento": [
     {
      "fecha": "2026-07-25",
      "nota": "Visita a Libertad 2860 y Agustín Álvarez 2562 (Florida) con Tamara y familia. Buscan mudarse desde Pilar. Van a ver más casas. Recontactar el lunes para ver interés / tomar la búsqueda."
+    },
+    {
+     "fecha": "2026-12-12",
+     "nota": "Descartado por Santiago (viejo). Recordatorio de calendario borrado."
     }
    ],
-   "updatedAt": "2026-07-25T15:20:00.000Z"
+   "updatedAt": "2026-12-12T12:30:00.000Z"
   },
   {
    "id": "vayelen250710",
@@ -46,15 +50,19 @@
    "resultado": "positiva",
    "calificacion": 4,
    "recontactar": "2026-07-13",
-   "recontactado": false,
-   "calendarEventId": "dilmqg0h03296be8h2bp6kva8g",
+   "recontactado": true,
+   "calendarEventId": "",
    "seguimiento": [
     {
      "fecha": "2026-07-10",
      "nota": "Visita realizada con Ayelén y su novio. Muy interesados (venían de una reserva caída por embargo). Pidieron planos, evalúan avanzar."
+    },
+    {
+     "fecha": "2026-12-12",
+     "nota": "Descartado por Santiago (viejo). Recordatorio de calendario borrado."
     }
    ],
-   "updatedAt": "2026-07-10T20:45:00.000Z"
+   "updatedAt": "2026-12-12T12:30:00.000Z"
   },
   {
    "id": "vmatias310726",
@@ -74,15 +82,19 @@
    "resultado": "positiva",
    "calificacion": 4,
    "recontactar": "2026-08-03",
-   "recontactado": false,
-   "calendarEventId": "40ppcpsepdfjsf2472fb6qsuvs",
+   "recontactado": true,
+   "calendarEventId": "",
    "seguimiento": [
     {
      "fecha": "2026-07-31",
      "nota": "Visita realizada con Matías. Vio 1° y 2° piso de Pinto 3575, le gustó mucho, pidió planos. Perfil inseguro, consulta con la madre. Recontactar sin falta el lunes 3/8."
+    },
+    {
+     "fecha": "2026-12-12",
+     "nota": "Descartado por Santiago (viejo). Recordatorio de calendario borrado."
     }
    ],
-   "updatedAt": "2026-07-31T14:54:00.000Z"
+   "updatedAt": "2026-12-12T12:30:00.000Z"
   },
   {
    "id": "vnatacha150826",
@@ -102,15 +114,19 @@
    "resultado": "positiva",
    "calificacion": 4,
    "recontactar": "2026-08-18",
-   "recontactado": false,
-   "calendarEventId": "1qopmb5v6ihbml3isbhfhd0ebk",
+   "recontactado": true,
+   "calendarEventId": "",
    "seguimiento": [
     {
      "fecha": "2026-08-15",
      "nota": "Visita realizada con Natacha, su pareja y amigos al 2° de Pinto 3575. Les gustó. Recontactar para segunda visita + reserva (lunes 17/8 es feriado, recordatorio armado para el martes 18/8 a las 10)."
+    },
+    {
+     "fecha": "2026-12-12",
+     "nota": "Descartado por Santiago (viejo). Recordatorio de calendario borrado."
     }
    ],
-   "updatedAt": "2026-08-15T17:30:00.000Z"
+   "updatedAt": "2026-12-12T12:30:00.000Z"
   },
   {
    "id": "vmacarena021026",
@@ -131,7 +147,7 @@
    "calificacion": 3,
    "recontactar": "2026-10-04",
    "recontactado": true,
-   "calendarEventId": "p97b9c0e0np6omu1knfhh2h7io",
+   "calendarEventId": "",
    "seguimiento": [
     {
      "fecha": "2026-12-12",
@@ -159,7 +175,7 @@
    "calificacion": 4,
    "recontactar": "2026-10-12",
    "recontactado": true,
-   "calendarEventId": "9650jnbjarlfmi0crj1bknbta0",
+   "calendarEventId": "",
    "seguimiento": [
     {
      "fecha": "2026-10-10",
@@ -191,7 +207,7 @@
    "calificacion": 3,
    "recontactar": "2026-10-13",
    "recontactado": true,
-   "calendarEventId": "q0p5vnonpdcemve6pia56r7ajg",
+   "calendarEventId": "",
    "seguimiento": [
     {
      "fecha": "2026-10-10",
@@ -223,7 +239,7 @@
    "calificacion": 3,
    "recontactar": "2026-10-13",
    "recontactado": true,
-   "calendarEventId": "q0p5vnonpdcemve6pia56r7ajg",
+   "calendarEventId": "",
    "seguimiento": [
     {
      "fecha": "2026-10-10",
@@ -255,7 +271,7 @@
    "calificacion": 3,
    "recontactar": "2026-10-13",
    "recontactado": true,
-   "calendarEventId": "q0p5vnonpdcemve6pia56r7ajg",
+   "calendarEventId": "",
    "seguimiento": [
     {
      "fecha": "2026-10-10",
@@ -287,7 +303,7 @@
    "calificacion": 3,
    "recontactar": "2026-10-16",
    "recontactado": true,
-   "calendarEventId": "a56m0k08k1a2qsmgmu0pi6fsro",
+   "calendarEventId": "",
    "seguimiento": [
     {
      "fecha": "2026-10-14",
@@ -319,7 +335,7 @@
    "calificacion": 3,
    "recontactar": "2026-11-02",
    "recontactado": true,
-   "calendarEventId": "l8dv3bhob03376cghenisi7kv0",
+   "calendarEventId": "",
    "seguimiento": [
     {
      "fecha": "2026-10-27",
@@ -350,15 +366,19 @@
    "resultado": "positiva",
    "calificacion": 3,
    "recontactar": "2026-12-04",
-   "recontactado": false,
-   "calendarEventId": "t5gnsufbc8o3s4pmnrube807rs",
+   "recontactado": true,
+   "calendarEventId": "",
    "seguimiento": [
     {
      "fecha": "2026-12-02",
      "nota": "Pide ficha de Pinto 3575 + otra opción de Saavedra a Vicente López. Recordatorio 4/12 10:00."
+    },
+    {
+     "fecha": "2026-12-12",
+     "nota": "Descartado por Santiago (viejo). Recordatorio de calendario borrado."
     }
    ],
-   "updatedAt": "2026-12-02T23:05:00.000Z"
+   "updatedAt": "2026-12-12T12:30:00.000Z"
   }
  ],
  "contactos": [
@@ -1148,5 +1168,5 @@
    "updatedAt": "2026-10-21T18:09:49.000Z"
   }
  ],
- "updatedAt": "2026-12-12T12:00:00.000Z"
+ "updatedAt": "2026-12-12T12:30:00.000Z"
 }
