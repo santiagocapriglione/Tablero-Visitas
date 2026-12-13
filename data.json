@@ -962,10 +962,10 @@
   },
   {
    "id": "calejandrorivero110926",
-   "nombre": "Alejandro Rivero",
-   "telefono": "",
+   "nombre": "Alejandra Riveiro",
+   "telefono": "+5491155787778",
    "email": "",
-   "relacion": "Inversor · rubro hotelero",
+   "relacion": "Inversora · hotelera",
    "tipos": [
     "desarrollos",
     "pozo",
@@ -977,9 +977,11 @@
    "temas": [
     "hoteles",
     "proyectos",
-    "tierras"
+    "tierras",
+    "Mendoza",
+    "Tigre"
    ],
-   "notas": "Inversor del listado para ofrecerle proyectos (desarrollos / pozo); algunos del grupo además compran tierras — confirmar si es el caso, anotado como \"Alejandro Hoteles Rivero\" (se interpretó que el hotelero es el rubro, confirmar). Pendiente: teléfono, cómo lo conoce y qué busca (hoteles para comprar/operar, u otro tipo de inversión).",
+   "notas": "Hotelera: tiene varios hoteles (Mendoza, Tigre, etc.). Inversora del listado para ofrecerle proyectos (desarrollos / pozo); confirmar si además compra tierras. Pendiente: cómo la conoce y qué busca hoy (hoteles para comprar/operar u otra inversión).",
    "ultimoContacto": "",
    "frecuenciaDias": 60,
    "proximoContacto": "2026-09-11",
@@ -993,9 +995,14 @@
      "fecha": "2026-09-11",
      "canal": "nota",
      "nota": "Definido el perfil del listado: son inversores para ofrecerles proyectos; algunos pueden comprar tierras. Pendiente: confirmar quiénes compran tierra y el ticket de cada uno."
+    },
+    {
+     "fecha": "2026-11-26",
+     "canal": "nota",
+     "nota": "Corregido el nombre (antes 'Alejandro Rivero') → Alejandra Riveiro. Hotelera con varios hoteles (Mendoza, Tigre, etc.). Cargado teléfono."
     }
    ],
-   "updatedAt": "2026-09-11T17:00:00.000Z"
+   "updatedAt": "2026-11-26T12:30:00.000Z"
   },
   {
    "id": "cagustinquiroga110926",
@@ -1190,7 +1197,35 @@
     }
    ],
    "updatedAt": "2026-10-21T18:09:49.000Z"
+  },
+  {
+   "id": "cpauladedios041226",
+   "nombre": "Paula de Dios",
+   "telefono": "+5491157743378",
+   "email": "",
+   "relacion": "Oferente de Libertad",
+   "tipos": [
+    "oportunidades",
+    "compraventa"
+   ],
+   "prioridad": "media",
+   "temas": [
+    "Libertad",
+    "inversión"
+   ],
+   "notas": "Oferente de Libertad. Es para invertir. Pendiente: qué ofrece exactamente y cómo la conoce.",
+   "ultimoContacto": "",
+   "frecuenciaDias": 60,
+   "proximoContacto": "2026-12-04",
+   "interacciones": [
+    {
+     "fecha": "2026-12-04",
+     "canal": "nota",
+     "nota": "Alta en la base: oferente de Libertad, para invertir. Con teléfono."
+    }
+   ],
+   "updatedAt": "2026-12-04T12:00:00.000Z"
   }
  ],
- "updatedAt": "2026-12-12T13:00:00.000Z"
+ "updatedAt": "2026-12-13T17:15:00.000Z"
 }
