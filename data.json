@@ -403,6 +403,37 @@
    "updatedAt": "2026-12-12T12:30:00.000Z",
    "etapa": "descartada",
    "proximaAccion": null
+  },
+  {
+   "id": "vtriana181226",
+   "fechaVisita": "2026-12-18",
+   "propiedad": {
+    "direccion": "Vergara 2251 (triplex, a confirmar)",
+    "localidad": "Florida",
+    "linkHoughton": "",
+    "linkTokko": "",
+    "dropbox": "10 Propiedades Generales / Florida / Vergara 2251"
+   },
+   "contacto": {
+    "nombre": "Triana",
+    "telefono": ""
+   },
+   "comentario": "Interesada en el triplex de Vergara. Falta coordinar la visita. Pendiente: teléfono y confirmar dirección exacta.",
+   "resultado": "positiva",
+   "calificacion": 3,
+   "calendarEventId": "gka9744aop9n3ov50burhlp6nk",
+   "seguimiento": [
+    {
+     "fecha": "2026-12-18",
+     "nota": "Nueva consulta de Triana por el triplex de Vergara. Coordinar visita. Recordatorio lunes 21/12 10:00."
+    }
+   ],
+   "updatedAt": "2026-12-18T12:00:00.000Z",
+   "etapa": "nueva",
+   "proximaAccion": {
+    "fecha": "2026-12-21",
+    "texto": "Escribirle a Triana para coordinar la visita al triplex"
+   }
   }
  ],
  "contactos": [
@@ -1227,5 +1258,5 @@
    "updatedAt": "2026-12-04T12:00:00.000Z"
   }
  ],
- "updatedAt": "2026-12-13T17:15:00.000Z"
+ "updatedAt": "2026-12-18T12:00:00.000Z"
 }
