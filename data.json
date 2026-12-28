@@ -438,6 +438,127 @@
     "fecha": "2026-12-21",
     "texto": "Escribirle a Triana para coordinar la visita al triplex"
    }
+  },
+  {
+   "id": "vteresa281226",
+   "fechaVisita": "2026-12-28",
+   "propiedad": {
+    "direccion": "Adolfo Alsina 2380",
+    "localidad": "Florida",
+    "linkHoughton": "",
+    "linkTokko": "",
+    "dropbox": "10 Propiedades General / Provincia de Buenos Aires / Vicente López / Adolfo Alsina 2380 Florida L Herbin"
+   },
+   "contacto": {
+    "nombre": "Teresa Mignone",
+    "telefono": "+5491165520202"
+   },
+   "comentario": "Vino con su hermana, arquitecta. Apellido a confirmar. Falta registrar impresión.",
+   "resultado": "neutra",
+   "calificacion": 0,
+   "etapa": "nueva",
+   "proximaAccion": {
+    "fecha": "2026-12-30",
+    "texto": "Escribirle a Teresa para saber la impresión de la visita"
+   },
+   "calendarEventId": "0g8g7ojb47npi8ll5211son308",
+   "seguimiento": [
+    {
+     "fecha": "2026-12-28",
+     "nota": "Vino con su hermana, arquitecta. Apellido a confirmar. Falta registrar impresión."
+    }
+   ],
+   "updatedAt": "2026-12-28T17:21:03.000Z"
+  },
+  {
+   "id": "vines281226",
+   "fechaVisita": "2026-12-28",
+   "propiedad": {
+    "direccion": "Adolfo Alsina 2380",
+    "localidad": "Florida",
+    "linkHoughton": "",
+    "linkTokko": "",
+    "dropbox": "10 Propiedades General / Provincia de Buenos Aires / Vicente López / Adolfo Alsina 2380 Florida L Herbin"
+   },
+   "contacto": {
+    "nombre": "Inés (colega)",
+    "telefono": "+5491128572707"
+   },
+   "comentario": "Colega; vino con una señora de unos 65 años. Poco probable: no entendía demasiado; le gustó, pero la escalera al segundo piso juega en contra.",
+   "resultado": "neutra",
+   "calificacion": 0,
+   "etapa": "descartada",
+   "proximaAccion": null,
+   "calendarEventId": "",
+   "seguimiento": [
+    {
+     "fecha": "2026-12-28",
+     "nota": "Colega; vino con una señora de unos 65 años. Poco probable: no entendía demasiado; le gustó, pero la escalera al segundo piso juega en contra."
+    }
+   ],
+   "updatedAt": "2026-12-28T17:21:03.000Z"
+  },
+  {
+   "id": "vluciano281226",
+   "fechaVisita": "2026-12-28",
+   "propiedad": {
+    "direccion": "Adolfo Alsina 2380",
+    "localidad": "Florida",
+    "linkHoughton": "",
+    "linkTokko": "",
+    "dropbox": "10 Propiedades General / Provincia de Buenos Aires / Vicente López / Adolfo Alsina 2380 Florida L Herbin"
+   },
+   "contacto": {
+    "nombre": "Luciano (productor, Naves)",
+    "telefono": "+5491154870772"
+   },
+   "comentario": "Productor, tiene un estudio en un barco (Naves, a confirmar). Le gustó y lo ve viable. Hay que seguirlo.",
+   "resultado": "positiva",
+   "calificacion": 4,
+   "etapa": "nueva",
+   "proximaAccion": {
+    "fecha": "2026-12-30",
+    "texto": "Seguimiento a Luciano: ver si avanza"
+   },
+   "calendarEventId": "2brj69c9j2qqrkdc6toc970b48",
+   "seguimiento": [
+    {
+     "fecha": "2026-12-28",
+     "nota": "Productor, tiene un estudio en un barco (Naves, a confirmar). Le gustó y lo ve viable. Hay que seguirlo."
+    }
+   ],
+   "updatedAt": "2026-12-28T17:21:03.000Z"
+  },
+  {
+   "id": "vmarina281226",
+   "fechaVisita": "2026-12-28",
+   "propiedad": {
+    "direccion": "Adolfo Alsina 2380",
+    "localidad": "Florida",
+    "linkHoughton": "",
+    "linkTokko": "",
+    "dropbox": "10 Propiedades General / Provincia de Buenos Aires / Vicente López / Adolfo Alsina 2380 Florida L Herbin"
+   },
+   "contacto": {
+    "nombre": "Marina (y Pablo)",
+    "telefono": ""
+   },
+   "comentario": "Vino con su esposo Pablo y una bebé; se mudaron varias veces. Tienen un PH para vender: opción de tomarlo al 1% y que reserven ad referéndum de esa venta. A consultar con Lucas Herbin, dueño de Alsina 2380. Falta teléfono.",
+   "resultado": "positiva",
+   "calificacion": 4,
+   "etapa": "nueva",
+   "proximaAccion": {
+    "fecha": "2026-12-30",
+    "texto": "Ver con Lucas Herbin la reserva ad referéndum y escribirle a Marina"
+   },
+   "calendarEventId": "4sdpgcvgc8ri3o3apkegdt3pf4",
+   "seguimiento": [
+    {
+     "fecha": "2026-12-28",
+     "nota": "Vino con su esposo Pablo y una bebé; se mudaron varias veces. Tienen un PH para vender: opción de tomarlo al 1% y que reserven ad referéndum de esa venta. A consultar con Lucas Herbin, dueño de Alsina 2380. Falta teléfono."
+    }
+   ],
+   "updatedAt": "2026-12-28T17:21:03.000Z"
   }
  ],
  "contactos": [
@@ -1262,5 +1383,5 @@
    "updatedAt": "2026-12-04T12:00:00.000Z"
   }
  ],
- "updatedAt": "2026-12-18T12:10:00.000Z"
+ "updatedAt": "2026-12-28T17:21:03.000Z"
 }
